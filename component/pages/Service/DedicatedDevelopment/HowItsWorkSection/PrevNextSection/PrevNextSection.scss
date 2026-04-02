@@ -1,0 +1,79 @@
+@import '/styles/config';
+.prev-next-wrapper {
+  margin-top: 60px;
+  max-width: 1620px;
+  .prenext-button {
+    display: flex;
+    gap: 6px;
+    max-width: 1338px;
+    justify-content: flex-end;
+    align-items: center;
+    h3 {
+      color: #dcdcdc;
+      cursor: pointer;
+      &.active {
+        color: var(--color-purple-primary);
+      }
+    }
+
+    .line {
+      width: 3px;
+      height: 30px;
+      background: #d9d9d9;
+    }
+  }
+  .prev-next-contant {
+    .line1 {
+      width: 419px;
+      height: 6px;
+      flex-shrink: 0;
+      background: #dee8fb;
+      position: absolute;
+      top: 2rem;
+      left: 2.8rem;
+    }
+    .content-wrapper {
+      display: flex;
+      // gap: 140px;
+      gap: 7.3vw;
+
+      .content {
+        // max-width: 300px;
+        width: 300px;
+        position: relative;
+        flex-shrink: 0;
+        .dot {
+          width: 70px;
+          height: 70px;
+          display: grid;
+          place-items: center;
+          margin-bottom: 20px;
+          .slide-number {
+            border-radius: 35px;
+            background: #a1aef9;
+            padding: 15px 21px;
+            z-index: 1;
+          }
+        }
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .prev-next-wrapper {
+    .prev-next-contant {
+      .content-wrapper {
+        width: 1620px;
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .prev-next-wrapper {
+    .prev-next-contant {
+      .content-wrapper {
+        width: 1620px;
+      }
+    }
+  }
+}

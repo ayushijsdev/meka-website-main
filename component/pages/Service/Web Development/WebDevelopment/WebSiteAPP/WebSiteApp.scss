@@ -1,0 +1,48 @@
+@import '/styles/config';
+
+.websiteapp-wrapper {
+  max-width: 1266px;
+  margin: auto;
+
+  .websiteapp-text-wrapper {
+    max-width: 731px;
+    margin-bottom: 40px;
+
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+
+  .websiteapp-content {
+    display: flex;
+    align-items: center;
+    column-gap: 50px;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (min-width: 769px) {
+  .websiteapp-content {
+    display: none !important;
+  }
+}
+
+@include on(mobile) {
+  .websiteapp-wrapper {
+    padding: 0px 16px;
+
+    .websiteapp-text-wrapper {
+      margin-bottom: 10px;
+
+      h2 {
+        margin-bottom: 10px;
+        font-size: 18px;
+      }
+    }
+
+    .websiteapp-content {
+      display: flex;
+      row-gap: 10px;
+    }
+  }
+}

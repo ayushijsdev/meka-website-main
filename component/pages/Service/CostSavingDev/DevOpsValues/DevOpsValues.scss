@@ -1,0 +1,64 @@
+@import '/styles/config';
+.devops-wrapper {
+  background: #f8f8fb;
+  width: 100%;
+
+  .devops-content-wrapper {
+    max-width: 1266px;
+    padding: 80px 0px;
+    margin: auto;
+    @media only screen and (max-width: 1280px) {
+      padding: 80px 24px;
+    }
+    .devops-text-wrapper {
+      max-width: 829px;
+      margin-bottom: 40px;
+      h2 {
+        margin-bottom: 20px;
+      }
+    }
+    .values {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      row-gap: 91px;
+      .value {
+        width: 75.32%;
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .devops-wrapper {
+    .devops-content-wrapper {
+      padding: 40px 24px;
+      .devops-text-wrapper {
+        width: auto;
+      }
+      .values {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 40px;
+        column-gap: 91px;
+        .value {
+          width: auto;
+        }
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .devops-wrapper {
+    .devops-content-wrapper {
+      padding: 20px 16px;
+      .devops-text-wrapper {
+        margin-bottom: 20px;
+        h2 {
+          margin-bottom: 10px;
+        }
+      }
+      .values {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+    }
+  }
+}

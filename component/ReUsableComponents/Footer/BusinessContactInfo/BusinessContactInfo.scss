@@ -1,0 +1,330 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+@import '/styles/config';
+.contactDetails {
+  position: relative;
+  top: 140px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  max-width: 1266px;
+  padding: 0px 24px;
+  z-index: 1;
+  @include on(tablet) {
+    top: 60px;
+  }
+  @include on(mobile) {
+    top: 40px;
+    padding: 0px 16px;
+  }
+  .formContainer {
+    width: 70%;
+    background: #324ff1;
+    padding: 3rem;
+
+    border-radius: 40px 0px 0px 40px;
+    @include on(tablet) {
+      border-radius: 40px;
+      width: 100%;
+      padding: 1.87rem;
+    }
+    @include on(xtablet) {
+      padding: 2rem;
+    }
+    @include on(mobile) {
+      padding: 20px;
+    }
+    p {
+      color: red;
+      font-size: 12px;
+      line-height: 18px;
+    }
+    h2 {
+      max-width: 570px;
+      color: var(--color-white);
+      font-weight: 600;
+    }
+    form {
+      .formWrapper {
+        .formInputPart {
+          margin-bottom: 20px;
+          display: flex;
+          gap: 30px;
+          padding-top: 0;
+          margin-top: 40px;
+          @media screen and (max-width: $medium) {
+            flex-direction: column;
+          }
+          @include on(mobile) {
+            margin-top: 0px;
+            gap: 10px;
+          }
+          .form__group {
+            position: relative;
+            padding: 15px 0 0;
+            width: 50%;
+            @include on(xtablet) {
+              width: 100%;
+            }
+          }
+
+          .form__field {
+            font-family: inherit;
+            width: 100%;
+            border: 0;
+            border-bottom: 1px solid white;
+            outline: 0;
+            color: white;
+            font-weight: 400;
+            padding: 7px 0;
+            background: transparent;
+            transition: border-color 0.2s;
+            font-size: 18px;
+
+            &::placeholder {
+              color: transparent;
+            }
+
+            &:placeholder-shown ~ .form__label {
+              cursor: text;
+              top: 20px;
+              font-size: 18px;
+              @include on(mobile) {
+                font-size: 12px;
+              }
+            }
+          }
+
+          .form__label {
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: block;
+            transition: 0.2s;
+            color: white;
+            font-size: 12px;
+          }
+
+          .form__field:focus {
+            ~ .form__label {
+              position: absolute;
+              top: 0;
+              display: block;
+              transition: 0.2s;
+              font-size: 12px;
+              font-weight: 400;
+            }
+            padding-bottom: 6px;
+            font-weight: 400;
+            border-width: 1px;
+            border-image-slice: 1;
+          }
+
+          .form__field {
+            &:required,
+            &:invalid {
+              box-shadow: none;
+            }
+          }
+        }
+      }
+      .formInputPart {
+        margin-bottom: 20px;
+        display: flex;
+        // align-items: center;
+        gap: 20px;
+        color: white;
+        .checkbox {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+
+          .main {
+            display: block;
+            position: relative;
+            padding-left: 35px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            color: white;
+            margin-top: 20px;
+            @include on(tablet) {
+              padding-left: 27px;
+            }
+            @include on(mobile) {
+              padding-left: 20px;
+            }
+          }
+
+          input[type='checkbox'] {
+            visibility: hidden;
+          }
+          .geekmark {
+            position: absolute;
+            top: 4px;
+            left: 0;
+            height: 18px;
+            width: 18px;
+            background-color: transparent;
+            border: 2px solid white;
+            display: grid;
+            place-items: center;
+            @include on(xtablet) {
+              top: 2px;
+            }
+            @include on(mobile) {
+              height: 14px;
+              width: 14px;
+            }
+          }
+
+          .main .geekmark:after {
+            width: 4px;
+            height: 11px;
+            border: solid #324ff1;
+            border-width: 0 2px 2px 0;
+            -webkit-transform: rotate(45deg);
+            -ms-transform: rotate(45deg);
+            transform: rotate(45deg);
+            @include on(mobile) {
+              width: 3px;
+              height: 8px;
+            }
+          }
+
+          .main input:checked ~ .geekmark {
+            background-color: white;
+            display: grid;
+            place-items: center;
+          }
+
+          .geekmark:after {
+            content: '';
+            position: absolute;
+            display: none;
+          }
+
+          .main input:checked ~ .geekmark:after {
+            display: block;
+          }
+        }
+      }
+      .about {
+        margin-bottom: 30px;
+        width: 100%;
+        display: flex;
+        align-items: flex-end;
+        position: relative;
+        justify-content: space-between;
+        .form__field {
+          position: absolute;
+        }
+        .form__group {
+          width: 100% !important;
+        }
+        label {
+          display: flex;
+          justify-content: flex-end;
+          color: white;
+          position: absolute;
+          bottom: -6px;
+          right: 0;
+          @include on(mobile) {
+            bottom: -15px;
+          }
+        }
+        input[type='file'] {
+          display: none;
+        }
+      }
+      .sendingDetails {
+        @media only screen and (max-width: $extra-medium) {
+          flex-direction: column;
+          gap: 30px !important;
+        }
+        h4 {
+          font-weight: 400;
+          margin: 0;
+          color: var(--color-white);
+          max-width: 340px;
+          @media only screen and (max-width: $extra-medium) {
+            text-align: start;
+          }
+        }
+      }
+    }
+    .sendingDetails {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+  .personReward {
+    position: relative;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background: #0044a4;
+    padding: 1.6rem;
+    border-radius: 0px 40px 40px 0px;
+    @media only screen and (max-width: $large) {
+      display: none !important;
+    }
+
+    button {
+      visibility: hidden;
+    }
+    .personDetail {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 30px;
+      h3 {
+        color: var(--color-white);
+        margin: 0;
+      }
+    }
+    p {
+      font-weight: 400;
+      color: var(--color-white);
+      margin: 0;
+    }
+  }
+}
+
+.slick-track {
+  display: flex;
+}
+ul.slick-dots {
+  display: flex !important;
+  justify-content: center;
+  position: absolute;
+  right: 50%;
+  gap: 9px;
+  transform: translate(80%, 50%);
+}
+button.slick-arrow.slick-next,
+button.slick-arrow.slick-prev {
+  display: none !important;
+}
+ul.slick-dots {
+  display: flex !important;
+  justify-content: center;
+}
+
+.slick-slider li::marker {
+  color: #a9a9a9;
+  font-size: 34px !important;
+}
+.slick-list {
+  overflow: hidden !important;
+}
+
+.slick-slider .slick-active::marker {
+  color: #ffffff;
+  font-size: 34px !important;
+}

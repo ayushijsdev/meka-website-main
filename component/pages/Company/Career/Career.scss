@@ -1,0 +1,30 @@
+.career-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      97deg,
+      #deeae4 3.36%,
+      #e4e9eb 26.53%,
+      #d6dff2 52.77%,
+      #cddaf4 75.13%,
+      #c0d3f4 96.66%
+    );
+}
+.career-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+  margin-top: 80px;
+  // padding: 0px 15px;
+}
+@media screen and (max-width: 992px) {
+  .career-container {
+    gap: 80px;
+    margin-top: 60px;
+  }
+}
+@media screen and (max-width: 560px) {
+  .career-container {
+    gap: 40px;
+    margin-top: 40px;
+  }
+}

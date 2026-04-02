@@ -1,0 +1,32 @@
+@import '/styles/config';
+.internreact-header {
+  border-radius: 60px;
+  background: url(/images/granuals.png),
+    linear-gradient(
+      97deg,
+      #deeae4 3.36%,
+      #e4e9eb 26.53%,
+      #d6dff2 52.77%,
+      #cddaf4 75.13%,
+      #c0d3f4 96.66%
+    );
+  @include on(tablet) {
+    border-radius: 0px;
+  }
+}
+
+@include on(tablet) {
+  .joinourcom-container {
+    display: none !important;
+  }
+}
+@include on(xtablet) {
+  .joinourcom-container {
+    display: none !important;
+  }
+}
+@include on(mobile) {
+  .joinourcom-container-mobile {
+    display: none !important;
+  }
+}

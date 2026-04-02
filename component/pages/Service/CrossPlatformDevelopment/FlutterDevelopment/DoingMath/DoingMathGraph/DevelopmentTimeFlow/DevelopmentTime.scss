@@ -1,0 +1,85 @@
+@import '/styles/config';
+.developmentflow-wrapper {
+  display: flex;
+  margin-top: 40px;
+  .flow-leftside {
+    width: 78.48%;
+    position: relative;
+    .hour-wrapper {
+      display: flex;
+      .line-1 {
+        width: 1px;
+        height: 280px;
+        background: #dcdcdc;
+      }
+      .line {
+        width: 1px;
+        height: 280px;
+        background: #dcdcdc;
+        margin-left: 22%;
+      }
+    }
+    .progress-container {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      position: absolute;
+      top: 7rem;
+      width: 100%;
+    }
+  }
+  .flow-rightside {
+    width: 41.58%;
+    border-radius: 24px;
+    background: var(--color-white);
+    box-shadow: 3px 3px 8px 0px rgba(0, 0, 0, 0.04);
+    padding: 64px 139px 64px 36px;
+    align-items: center;
+    margin-right: -7rem;
+    .persantage {
+      display: flex;
+      gap: 11px;
+    }
+  }
+}
+@media screen and (max-width: 1440px) {
+  .flow-rightside {
+    display: none;
+  }
+}
+
+@include on(tablet) {
+  .developmentflow-wrapper {
+    .flow-leftside {
+      width: 100%;
+      .progress-container {
+        top: 5rem;
+      }
+    }
+    .flow-rightside {
+      display: none;
+    }
+  }
+}
+@include on(mobile) {
+  .developmentflow-wrapper {
+    margin-top: 20px;
+    .flow-leftside {
+      .progress-container {
+        top: 4rem;
+        gap: 10px;
+      }
+      .hour-wrapper {
+        .line-1 {
+          height: 218px;
+        }
+        .line {
+          height: 218px;
+        }
+      }
+    }
+    .flow-rightside {
+      display: none;
+    }
+  }
+}

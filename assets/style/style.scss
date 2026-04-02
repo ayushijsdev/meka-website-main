@@ -1,0 +1,19 @@
+html {
+  scroll-behavior: smooth;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  font-weight: normal;
+  margin-block-start: 0em;
+  margin-block-end: 0em;
+}
+
+h5 {
+  font-weight: normal;
+}
+p {
+  color: var(--body-text);
+}

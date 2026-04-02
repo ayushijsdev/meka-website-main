@@ -1,0 +1,60 @@
+@import '/styles/config';
+.devops-techstack-wrapper {
+  background: #f5f6fe;
+  width: 100%;
+  .devops-techstack-content-wrapper {
+    max-width: 1266px;
+    margin: auto;
+    padding: 70px 0px;
+    @media (max-width: 1280px) {
+      padding: 70px 24px;
+    }
+    .techstack-text-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      p {
+        max-width: 509px;
+      }
+      h2 {
+        max-width: 486px;
+      }
+    }
+  }
+  .technology-names {
+    margin-top: 80px;
+    display: flex;
+    gap: 40px;
+  }
+}
+@include on(tablet) {
+  .devops-techstack-wrapper {
+    .devops-techstack-content-wrapper {
+      padding: 40px 24px;
+
+      .techstack-text-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+    .technology-names {
+      flex-direction: column-reverse;
+    }
+  }
+}
+@include on(mobile) {
+  .devops-techstack-wrapper {
+    .devops-techstack-content-wrapper {
+      padding: 20px 16px;
+      .techstack-text-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+    }
+    .technology-names {
+      flex-direction: column-reverse;
+      margin-top: 20px;
+    }
+  }
+}

@@ -1,0 +1,39 @@
+.AdvanceIoSAppContainer {
+  .Advanced-ios-app-content {
+    max-width: 1266px;
+    margin: auto;
+    .AdvanceIoSAppWrapper {
+      display: flex;
+      justify-content: space-between;
+
+      h2 {
+        font-weight: 600;
+        color: var(--color-white);
+        max-width: 607px;
+      }
+      p {
+        margin-top: 10px;
+        color: var(--color-white);
+        max-width: 487px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 992px) {
+  .AdvanceIoSAppContainer {
+    .AdvanceIoSAppWrapper {
+      flex-direction: column;
+      p {
+        margin-top: 20px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 560px) {
+  .AdvanceIoSAppContainer {
+    .AdvanceIoSAppWrapper {
+      max-width: 328px;
+      padding: 0px;
+    }
+  }
+}

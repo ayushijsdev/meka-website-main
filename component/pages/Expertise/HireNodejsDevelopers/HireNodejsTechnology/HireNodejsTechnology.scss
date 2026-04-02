@@ -1,0 +1,20 @@
+@import '/styles/config';
+.flutterTechnology-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  @include on(mobile) {
+    padding: 0px 16px;
+  }
+  .fluttertechnology-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 60px;
+    p {
+      max-width: 680px;
+    }
+  }
+}

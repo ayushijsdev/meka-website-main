@@ -1,0 +1,149 @@
+@import '/styles/config';
+.bookconsultaion-wrapper {
+  max-width: 1320px;
+  margin: auto;
+  border-radius: 60px;
+  padding: 80px 0px;
+  cursor: pointer;
+  background: linear-gradient(
+    224deg,
+    #4c22d4 0%,
+    #0a64d4 33.16%,
+    #07a0ef 67.01%,
+    #01c4e8 100%
+  );
+  @media only screen and (max-width: 1316px) {
+    border-radius: 0px;
+  }
+  .bookconsultaion-text-wrapper {
+    width: 76.69%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    p {
+      font-weight: 400;
+      color: var(--color-white);
+      // width: 40.29%;
+      max-width: 407px;
+    }
+    .bookconsultation-rightpart {
+      max-width: 494px;
+      // padding-left: 79px;
+      h1 {
+        font-weight: 600;
+        color: var(--color-white);
+        margin-bottom: 34px;
+      }
+    }
+
+    @include on('xlaptop') {
+      width: 95%;
+    }
+  }
+}
+
+.bookconsultaion-wrapper-tabletview {
+  display: none;
+}
+@include on(tablet) {
+  .bookconsultaion-wrapper {
+    display: none;
+  }
+  .bookconsultaion-wrapper-tabletview {
+    width: 100%;
+    display: block;
+    margin: auto;
+    border-radius: 0px;
+
+    background: linear-gradient(
+      224deg,
+      #4c22d4 0%,
+      #0a64d4 33.16%,
+      #07a0ef 67.01%,
+      #01c4e8 100%
+    );
+    .bookconsultaion-text-wrapper {
+      padding: 40px 20px 40px 14vw;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+      p {
+        font-weight: 400;
+        color: var(--color-white);
+        // width: auto;
+        width: 70%;
+        margin-bottom: 4px;
+      }
+
+      h1 {
+        width: 80%;
+        font-weight: 600;
+        color: var(--color-white);
+      }
+    }
+  }
+}
+
+@include on('xtablet') {
+  .bookconsultaion-wrapper-tabletview {
+    .bookconsultaion-text-wrapper {
+      h1 {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .bookconsultaion-wrapper-tabletview {
+    .bookconsultaion-text-wrapper {
+      padding-left: 10vw;
+    }
+  }
+}
+
+@include on(mobile) {
+  .bookconsultaion-wrapper-tabletview {
+    padding-left: 16px;
+
+    .bookconsultaion-text-wrapper {
+      padding: 37px 16px;
+      gap: 20px;
+
+      p {
+        margin-bottom: 10px;
+        width: 99%;
+      }
+
+      h1 {
+        width: 99.5%;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .bookconsultaion-wrapper-tabletview {
+    .bookconsultaion-text-wrapper {
+      h1 {
+        width: 90%;
+      }
+    }
+  }
+}
+
+.bookconsultation-leftpart {
+  @media screen and (max-width: 992px) {
+    display: flex;
+    align-items: end;
+  }
+}
+
+.bookconsultation-leftpart {
+  @media screen and (max-width: 560px) {
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+  }
+}

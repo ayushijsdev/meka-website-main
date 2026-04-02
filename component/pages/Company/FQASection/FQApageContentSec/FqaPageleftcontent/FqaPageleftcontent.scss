@@ -1,0 +1,63 @@
+@import '/styles/config';
+.fqapageleftcontent-wrapper {
+  max-width: 618px;
+  @include on(tablet) {
+    max-width: unset;
+  }
+  h1 {
+    margin-bottom: 40px;
+    margin-top: 80px;
+    @include on(tablet) {
+      margin-top: 60px;
+    }
+    @include on(mobile) {
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .questions-container-box {
+    .Questions {
+      h3 {
+        margin-bottom: 40px;
+        @include on(mobile) {
+          margin-bottom: 20px;
+        }
+      }
+      .question {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        padding: 20px 30px;
+        .i {
+          color: var(--color-purple-primary);
+        }
+        @include on(mobile) {
+          gap: 10px;
+          padding: 10px;
+        }
+        cursor: pointer;
+        &.active {
+          color: var(--color-purple-primary);
+        }
+        p {
+          width: 90%;
+          flex-grow: 1;
+        }
+      }
+      .fqa-ans {
+        margin-left: 77px;
+        @include on(mobile) {
+          margin-left: 37px;
+        }
+      }
+      .question-b {
+        margin-left: 77px;
+        @include on(mobile) {
+          margin-left: 37px;
+        }
+      }
+    }
+  }
+}

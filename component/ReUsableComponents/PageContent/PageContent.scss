@@ -1,0 +1,55 @@
+@import '/styles/config';
+.pagecontent-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 80px;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+
+  h2 {
+    width: 66%;
+  }
+  .contents-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    .content-list {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      .icon {
+        font-size: 24px;
+        color: var(--color-purple-primary);
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .pagecontent-wrapper {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 60px;
+    h2 {
+      width: auto;
+    }
+  }
+}
+@include on(mobile) {
+  .pagecontent-wrapper {
+    padding: 0px 16px;
+    gap: 20px;
+    margin-top: 40px;
+    .contents-list {
+      .content-list {
+        .icon {
+          font-size: 20px;
+        }
+      }
+    }
+  }
+}

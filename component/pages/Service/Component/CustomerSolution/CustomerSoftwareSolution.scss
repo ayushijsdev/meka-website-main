@@ -1,0 +1,236 @@
+@import '/styles/config';
+.container {
+  max-width: 1266px;
+  margin: auto;
+
+  .SoftSolnContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+    @include on(tablet) {
+      align-items: flex-start;
+      flex-direction: column;
+      margin-bottom: 40px;
+    }
+    @include on(mobile) {
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-weight: 600;
+      max-width: 387px;
+      color: var(--text-color);
+    }
+    p {
+      margin: 0;
+      font-weight: 400;
+      max-width: 544px;
+      color: var(--text-color);
+      @include on(tablet) {
+        max-width: 453px;
+        margin-top: 20px;
+      }
+      @include on(mobile) {
+        margin-top: 10px;
+      }
+    }
+  }
+
+  .SolutionContainer {
+    display: flex;
+    margin-top: 40px;
+    gap: 30px;
+    align-items: center;
+    @include on(tablet) {
+      gap: 20px;
+    }
+    img {
+      width: 60%;
+      border-radius: 40px;
+    }
+
+    .SolutionContent {
+      width: 100%;
+      h3 {
+        margin-bottom: 20px;
+        font-weight: 600;
+        color: var(--color-footer);
+      }
+      p {
+        margin-bottom: 20px;
+        font-weight: 400;
+        color: var(--text-color);
+      }
+      div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        p {
+          color: var(--text-color);
+          font-weight: 400;
+          cursor: pointer;
+
+          &.underline {
+            text-decoration: underline;
+            &:hover {
+              color: #324ff1;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .SolutionContainerTabletView {
+    margin-top: 80px;
+    gap: 20px;
+    span {
+      background: #a1aef9;
+      border-radius: 24px;
+      padding: 10px 20px;
+      color: #324ff1;
+    }
+  }
+  .SolutionContainer {
+    span {
+      &:hover {
+        background: #324ff1;
+        color: #a1aef9;
+      }
+    }
+  }
+  .SolutionContainerTabletView {
+    span {
+      &:hover {
+        background: #324ff1;
+        color: #a1aef9;
+      }
+    }
+  }
+}
+.SolutionContainerTabletView {
+  display: none !important;
+}
+@media screen and (max-width: 1280px) {
+  .container {
+    padding: 0px 24px;
+    margin: 0px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .container {
+    .SolutionContainer {
+      gap: 1rem !important;
+    }
+    .SolutionContainerTabletView {
+      display: flex !important;
+      flex-direction: column;
+      margin-top: 40px;
+    }
+    .SoftSolnContainer {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .SolutionContainer {
+      display: none !important;
+    }
+
+    .SolutionContainerTabletView {
+      .solution-tablet-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        .tablet-img {
+          width: 100%;
+          display: flex;
+          img {
+            width: 100%;
+            border-radius: 40px;
+          }
+        }
+        .tablet-solution-text-wrapper {
+          h3 {
+            margin-top: 20px;
+            margin-bottom: 13px;
+            font-size: 27px;
+          }
+          p {
+            font-size: 18px;
+          }
+        }
+      }
+      .pages-wrapper {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        p {
+          &.underline {
+            text-decoration: underline;
+            &:hover {
+              color: #324ff1;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 707px) {
+  .container {
+    .SolutionContainerTabletView {
+      .solution-tablet-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+}
+@media screen and (max-width: 560px) {
+  .container {
+    padding: 0px 16px;
+    .SolutionContainerTabletView {
+      margin-top: 20px;
+      gap: 6px;
+      img {
+        width: 100%;
+        border-radius: 20px !important;
+      }
+
+      .solution-tablet-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        .tablet-img {
+          width: 100%;
+          display: flex;
+          img {
+            width: 100%;
+          }
+        }
+        .tablet-solution-text-wrapper {
+          h3 {
+            font-size: 18px;
+            margin-bottom: 4px;
+            margin-top: 0px;
+          }
+          p {
+            font-size: 12px;
+            line-height: 18px;
+          }
+        }
+      }
+      .pages-wrapper {
+        flex-direction: column;
+        gap: 4px;
+        margin-bottom: 10px;
+        p {
+          &.underline {
+            text-decoration: underline;
+            &:hover {
+              color: #324ff1;
+            }
+          }
+        }
+      }
+    }
+  }
+}

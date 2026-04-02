@@ -1,0 +1,85 @@
+@import '/styles/config';
+.advantageofcross-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .advantageofcross-leftpart {
+    max-width: 475px;
+    h1 {
+      color: var(--black-txt-color);
+    }
+    p {
+      color: var(--black-txt-color);
+      margin: 20px 0px;
+    }
+  }
+  .advantagecards-wrapper {
+    max-width: 540px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    .scalability {
+      background: #fdf8f5;
+    }
+    .scalability-number {
+      background: #f5e6dd;
+    }
+    .quicker {
+      background: #f3fafe;
+    }
+    .quicker-number {
+      background: #d9ecf8;
+      color: #1c9dee;
+    }
+    .reduced {
+      background: #f4f8fd;
+    }
+    .reduced-number {
+      background: #e0ecfb;
+      color: #2b76e7;
+    }
+  }
+}
+
+@include on(tablet) {
+  .advantageofcross-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    .advantageofcross-leftpart {
+      max-width: unset;
+    }
+
+    .advantagecards-wrapper {
+      max-width: unset;
+      flex-direction: column;
+      margin-top: 80px;
+    }
+  }
+}
+@include on(mobile) {
+  .advantageofcross-wrapper {
+    padding: 0px 16px;
+    .advantageofcross-leftpart {
+      p {
+        margin: 10px 0px 20px 0px;
+      }
+      button {
+        padding: 6px 10px;
+        .i {
+          color: var(--color-purple-primary);
+          width: 14px;
+          height: 14px;
+        }
+      }
+    }
+    .advantagecards-wrapper {
+      margin-top: 20px;
+      gap: 10px;
+    }
+  }
+}

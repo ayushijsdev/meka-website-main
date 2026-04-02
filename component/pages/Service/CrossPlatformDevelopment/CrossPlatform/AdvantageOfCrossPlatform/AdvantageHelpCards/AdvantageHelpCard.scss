@@ -1,0 +1,62 @@
+@import '/styles/config';
+.advantagecard-wrapper {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  border-radius: 24px;
+  background: #fdf8f5;
+  padding: 30px;
+  .number {
+    display: grid;
+    place-items: center;
+    color: #e17a40;
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 700;
+    border-radius: 35px;
+    background: #f5e6dd;
+    padding: 15px 25px;
+    height: 70px;
+    width: 70px;
+  }
+  .advantage-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: calc(100% - 90px);
+
+    @include on('mobile') {
+      width: calc(100% - 40px);
+    }
+
+    h3 {
+      font-weight: 600;
+      color: var(--black-txt-color);
+    }
+    p {
+      font-weight: 400;
+      color: var(--black-txt-color);
+    }
+  }
+}
+@include on(tablet) {
+  .advantagecard-wrapper {
+    .number {
+      border-radius: 50px;
+      padding: 20px;
+    }
+  }
+}
+@include on(mobile) {
+  .advantagecard-wrapper {
+    gap: 10px;
+    padding: 20px 10px;
+    .number {
+      padding: 0;
+      font-size: 18px;
+      line-height: 27px;
+      height: 30px;
+      width: 30px;
+    }
+  }
+}

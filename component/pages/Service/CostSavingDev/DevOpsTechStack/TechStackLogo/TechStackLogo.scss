@@ -1,0 +1,32 @@
+@import '/styles/config';
+
+.techstacklogo-wrapper {
+  flex-grow: 1;
+
+  .techstack-logo-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 40px;
+    row-gap: 30px;
+    column-gap: 36px;
+    .logo-name {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+  }
+}
+@include on(mobile) {
+  .techstacklogo-wrapper {
+    .techstack-logo-wrapper {
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-top: 20px;
+      .logo-name {
+        img {
+          width: 16%;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+@import '/styles//config';
+.tabletview-menubar-wrapper {
+  position: absolute;
+  width: 100%;
+  left: -0.5px;
+  top: 0px;
+  padding: 20px 0px 28px 0px;
+  background: var(--color-white);
+  z-index: 1;
+  @include on(mobile) {
+    padding: 10px 0px 28px 0px;
+  }
+  .tabletview-titlebar {
+    width: 93.75%;
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    @include on(mobile) {
+      width: 91.11%;
+    }
+    .logo-button {
+      display: flex;
+      gap: 10px;
+
+      align-items: flex-start;
+      a {
+        width: 65%;
+        @include on(tablet) {
+          width: 65%;
+        }
+        @include on(mobile) {
+          width: 143px;
+        }
+        .logo {
+          width: 100%;
+        }
+      }
+    }
+    .MenuIcon {
+      width: 26px;
+
+      @include on(mobile) {
+        width: 24px;
+        display: flex;
+      }
+    }
+  }
+  .bottompart-tableview-menu {
+    width: 93.75%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 25px;
+    .link-content {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      .link-contents {
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+        h3 {
+          font-weight: 600;
+          font-size: 15px;
+          line-height: 22px;
+          color: var(--text-color);
+          &.active {
+            color: var(--color-purple-primary);
+          }
+        }
+      }
+      .subcontent {
+        display: flex;
+        gap: 11px;
+        align-items: flex-start;
+        .techicon {
+          font-size: 20px;
+          color: var(--color-purple-primary);
+        }
+        h2 {
+          font-weight: 400;
+          font-size: 15px;
+          line-height: 22px;
+          color: var(--text-color);
+          &:hover {
+            color: var(--color-purple-primary);
+          }
+        }
+        .img {
+          width: 24px;
+        }
+      }
+    }
+    .link-name {
+      display: flex;
+      justify-content: space-between;
+      h3 {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 30px;
+        color: var(--font-color);
+      }
+      .icon {
+        font-size: 20px;
+      }
+      &.active {
+        h3 {
+          color: var(--color-purple-primary);
+        }
+      }
+    }
+    .link-techname-icon {
+      display: flex;
+      gap: 10px;
+      img {
+        width: 24px;
+      }
+    }
+  }
+  .button-tabletviewmenu {
+    width: 93.75%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    margin: auto;
+  }
+}
+@media (max-width: 360px) {
+  .tabletview-menubar-wrapper {
+    padding: 10px 0px 30px 0px;
+    .tabletview-titlebar {
+      width: 91.11%;
+      .logo-button {
+        .logo {
+          width: 65%;
+        }
+        .hirindbutton {
+          width: 88px;
+        }
+      }
+      i {
+        font-size: 21px;
+      }
+    }
+    .bottompart-tableview-menu {
+      gap: 12px;
+      // .link-name {
+      //   h3 {
+      //     font-size: 18px;
+      //   }
+      // }
+    }
+    .button-tabletviewmenu {
+      button {
+        width: 83px;
+        font-size: 12px;
+        padding: 6px 10px;
+      }
+    }
+  }
+}

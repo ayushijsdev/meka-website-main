@@ -1,0 +1,70 @@
+.companypopupbox-wrapper {
+  display: flex;
+  width: 318px;
+
+  height: 250px;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 50px;
+  background: #fff;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+  left: 64%;
+  position: absolute;
+  top: 8.8rem;
+  z-index: 1;
+  .img-techname {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    .icon {
+      width: 24px;
+    }
+    h3 {
+      font-size: 22px;
+      margin-top: 14px;
+    }
+    &:hover {
+      .icon {
+        fill: rgba(0, 30, 195, 1);
+      }
+      h3 {
+        color: rgba(0, 30, 195, 1);
+      }
+    }
+  }
+  .companypopup-container {
+    padding: 18px 52px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .latest-blog-post-wrapper {
+    border-radius: 0px 0px 50px 50px;
+    background: #ececec;
+    padding: 30px 40px;
+    align-self: stretch;
+    .img-techname {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .sunmenu-content {
+      margin-left: 2.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+      .techname-arrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        .i {
+          font-size: 20px;
+        }
+        h4 {
+          color: #515151;
+        }
+      }
+    }
+  }
+}

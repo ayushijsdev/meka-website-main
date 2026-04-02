@@ -1,0 +1,94 @@
+@import '/styles/config';
+.download-ebook-wrapper {
+  max-width: 1320px;
+  margin: auto;
+  border-radius: 36px;
+  // background: #05c;
+  position: relative;
+  z-index: 200;
+  background-image: url('/images/Appcost.png');
+
+  @include on(tablet) {
+    background-image: url('/images/tabletAppcost.png');
+    background-size: cover;
+  }
+  @include on(mobile) {
+    background-image: url('/images/appcostmobileview.png');
+    background-size: cover;
+    border-radius: 0px;
+  }
+  // overflow: hidden;
+
+  // .clippath-ebook-wrapper {
+  //   background-image: url('/images/clippathimg2.png');
+  //   background-repeat: no-repeat;
+  //   height: 100%;
+  //   position: absolute;
+  //   background-size: conain;
+  //   width: 100%;
+  //   z-index: -1;
+  //   background-size: contain;
+  //   top: 0;
+  // }
+  img {
+    position: absolute;
+    // width: 13%;
+    left: 4.38rem;
+    bottom: 2.68rem;
+    @include on(tablet) {
+      position: unset;
+      margin-top: -2rem;
+      align-self: baseline;
+    }
+  }
+  .img-btn-wrapper-download-book {
+    display: flex;
+    gap: 55px;
+    padding-left: 75px;
+    padding-right: 39px;
+    @include on(mobile) {
+      flex-direction: column;
+      padding-left: 36px;
+      padding-right: 34px;
+      gap: 0px;
+    }
+  }
+  .ebook-text-btn-wrapper {
+    display: flex;
+    width: 50%;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7.06rem 0px;
+    @include on(tablet) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 40px;
+      padding: 83px 0px 53px 0px;
+      max-width: 371px;
+      width: auto;
+      margin: unset;
+    }
+    @include on(mobile) {
+      padding: 0px 0px 50px 0px;
+      gap: 20px;
+    }
+    p {
+      color: #fff;
+      width: 60%;
+      @include on(tablet) {
+        width: auto;
+      }
+    }
+    button {
+      display: flex;
+      border: none;
+      padding: 10px 20px;
+      align-items: flex-start;
+      gap: 10px;
+      border-radius: 24px;
+      background: #fff;
+      color: var(--color-purple-primary);
+    }
+  }
+}

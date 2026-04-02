@@ -1,0 +1,74 @@
+@import '/styles/config';
+
+.hireflutter-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      97deg,
+      #a6dff3 3.36%,
+      #cfe5f1 26.53%,
+      #ececf3 52.77%,
+      #ebebf1 75.13%,
+      #e9e9f0 96.66%
+    );
+}
+.herocontent {
+  margin-top: 80px;
+  align-self: center;
+  @include on(tablet) {
+    margin-top: 40px;
+  }
+  @include on(mobile) {
+    margin-top: 30px;
+  }
+}
+.hireflutter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@include on(tablet) {
+  .hireflutter-container {
+    gap: 80px;
+  }
+}
+@include on(mobile) {
+  .hireflutter-container {
+    gap: 40px;
+  }
+}
+.img-size-herosec {
+  width: 36% !important;
+  @media screen and (max-width: 1024px) {
+    display: none;
+  }
+}
+.hero-sec-wrapper-con {
+  margin: 0px auto 0px !important;
+}
+
+.h1e {
+  @media screen and (max-width: 1286px) {
+    font-size: 4.5vw !important;
+    line-height: 60px !important;
+  }
+  @media screen and (max-width: 1024px) {
+    font-size: 4.9vw !important;
+    width: 70% !important;
+  }
+  @include on(tablet) {
+    font-size: 5.2vw !important;
+  }
+  @include on(xtablet) {
+    font-size: 5.5vw !important;
+    line-height: 50px !important;
+  }
+  @include on(mobile) {
+    font-size: 7vw !important;
+    line-height: 45px !important;
+    width: auto !important;
+  }
+  @include on(xmobile) {
+    font-size: 8vw !important;
+    line-height: 40px !important;
+  }
+}

@@ -1,0 +1,78 @@
+@import '/styles/config';
+.blogcard-wrapper {
+  min-width: 402px;
+  border-radius: 40px;
+  background: var(--color-hover-light);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.2s ease-in;
+  @include on(mobile) {
+    min-width: 220px;
+    border-radius: 20px;
+  }
+
+  .blogcard-text-wrapper {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 50%;
+    justify-content: space-between;
+    @include on(mobile) {
+      padding: 10px 10px 0px 10px;
+    }
+    h4 {
+      color: var(--text-color);
+      font-weight: 400;
+    }
+    .direction {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      svg {
+        font-size: 12px;
+        color: rgba(0, 0, 0, 1);
+      }
+    }
+    $line-height: 1.4;
+    $lines-to-show: 3;
+    h2 {
+      color: var(--text-color);
+      font-weight: 400;
+      flex-grow: 1;
+      display: block;
+      display: -webkit-box;
+      max-width: 400px;
+      // height: 27px * $line-height * $lines-to-show;
+      -webkit-line-clamp: $lines-to-show;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+  img {
+    width: 100%;
+    border-radius: 40px;
+    transition: all 0.2s ease-in;
+    @include on(mobile) {
+      border-radius: 20px;
+    }
+  }
+  &:hover {
+    background: #d6dcfc;
+    border-radius: 30px;
+    @include on(mobile) {
+      border-radius: 10px;
+    }
+    h2 {
+      color: var(--color-purple-primary);
+    }
+    img {
+      border-radius: 30px;
+      @include on(mobile) {
+        border-radius: 10px;
+      }
+    }
+  }
+}

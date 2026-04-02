@@ -1,0 +1,129 @@
+@import '/styles/config';
+.discovery-expert-wrapper {
+  max-width: 1320px;
+  margin: auto;
+  border-radius: 60px;
+  padding: 80px 155px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background: linear-gradient(
+    224deg,
+    #4c22d4 0%,
+    #0a64d4 33.16%,
+    #07a0ef 67.01%,
+    #01c4e8 100%
+  );
+  .left-side {
+    max-width: 612px;
+    h1 {
+      color: #fff;
+    }
+    .btn-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 23px;
+
+      h2 {
+        color: #fff;
+      }
+    }
+
+    @include on('xlaptop') {
+      max-width: 500px;
+    }
+  }
+  .right-side {
+    max-width: 398px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    p {
+      color: #fff;
+    }
+    ul {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      li {
+        color: #fff;
+        list-style: none;
+      }
+    }
+  }
+
+  @media screen and (max-width: 1320px) {
+    padding: 80px 24px;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+.discovery-expert-tablet-wrapper {
+  display: none;
+}
+@include on(tablet) {
+  .discovery-expert-tablet-wrapper {
+    border-radius: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    width: 79.12%;
+    background: linear-gradient(
+      224deg,
+      #4c22d4 0%,
+      #0a64d4 33.16%,
+      #07a0ef 67.01%,
+      #01c4e8 100%
+    );
+
+    h1 {
+      color: #fff;
+    }
+    .btn-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      h2 {
+        color: #fff;
+        max-width: 397px;
+      }
+      @include on(mobile) {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+    }
+
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    p {
+      color: #fff;
+    }
+    ul {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      li {
+        color: #fff;
+        list-style: none;
+      }
+    }
+    .expert-container {
+      width: 79.89%;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+      padding: 40px 0px;
+      @include on(mobile) {
+        gap: 20px;
+        padding: 30px 16px;
+        width: auto;
+      }
+    }
+  }
+  .discovery-expert-wrapper {
+    display: none;
+  }
+}

@@ -1,0 +1,42 @@
+@import '/styles/config';
+.designtool-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .designtool-textwrapper {
+    margin-bottom: 40px;
+    max-width: 790px;
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+  .designtool-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+}
+@include on(tablet) {
+  .designtool-wrapper {
+    .designtool-textwrapper {
+      width: auto;
+    }
+    .designtool-container {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+}
+@include on(mobile) {
+  .designtool-wrapper {
+    padding: 0px 16px;
+    .designtool-textwrapper {
+      width: auto;
+    }
+    .designtool-container {
+      flex-direction: column;
+    }
+  }
+}

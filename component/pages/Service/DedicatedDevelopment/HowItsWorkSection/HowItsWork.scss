@@ -1,0 +1,42 @@
+@import '/styles/config';
+.howitswork-wrapper {
+  background: #f8f8fb;
+  padding: 40px 0px 40px 0px;
+  overflow: hidden;
+  @media (max-width: 1280px) {
+    padding: 40px 24px;
+  }
+
+  .howitswork-contant {
+    max-width: 1266px;
+    margin: auto;
+
+    h1 {
+      margin-bottom: 20px;
+    }
+    p {
+      width: 45.98%;
+    }
+  }
+}
+
+@media screen and (max-width: 1690px) {
+  .howitswork-wrapper {
+    padding-left: 24px;
+  }
+}
+@include on(tablet) {
+  .howitswork-wrapper {
+    .howitswork-contant {
+      margin: auto;
+      p {
+        width: auto;
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .howitswork-wrapper {
+    padding: 40px 15px;
+  }
+}

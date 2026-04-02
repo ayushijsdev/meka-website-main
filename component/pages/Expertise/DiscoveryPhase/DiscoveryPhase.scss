@@ -1,0 +1,28 @@
+@import '/styles/config';
+.discovery-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #cef2f2 0%,
+      #dcf5f5 24.83%,
+      #eee 52.96%,
+      #eddded 76.92%,
+      #e8c7e7 100%
+    );
+}
+
+.Discovery-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@include on(tablet) {
+  .Discovery-container {
+    gap: 80px;
+  }
+}
+@include on(mobile) {
+  .Discovery-container {
+    gap: 40px;
+  }
+}

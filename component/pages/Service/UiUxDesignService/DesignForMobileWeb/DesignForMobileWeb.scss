@@ -1,0 +1,50 @@
+@import '/styles/config';
+.Designformobileweb-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .designformobile-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    h2 {
+      max-width: 366px;
+    }
+    p {
+      max-width: 500px;
+    }
+  }
+  .designcards-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+  }
+}
+@include on(tablet) {
+  .Designformobileweb-wrapper {
+    .designformobile-text-wrapper {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .designcards-container {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+}
+@include on(mobile) {
+  .Designformobileweb-wrapper {
+    padding: 0px 16px;
+    .designformobile-text-wrapper {
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .designcards-container {
+      gap: 10px;
+    }
+  }
+}

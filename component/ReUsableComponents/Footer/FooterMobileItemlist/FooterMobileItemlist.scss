@@ -1,0 +1,59 @@
+.footermobilelist-container {
+  display: grid;
+  grid-template-columns: 0.8fr 1fr;
+  gap: 1rem;
+  .listitem-title-wrapper {
+    display: flex;
+    flex-direction: column;
+    // width: 40%;
+    justify-self: baseline;
+    gap: 10px;
+    .listitem-title {
+      h3 {
+        &.active {
+          border-bottom: 1px solid white;
+        }
+      }
+    }
+  }
+  .item-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    justify-self: center;
+    h4 {
+      color: #c6c6c6 !important;
+      &:hover {
+        color: white !important;
+      }
+    }
+  }
+}
+.ofc-contact-mobile-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 20px;
+
+  .mobile-ofc-footer {
+    justify-self: center;
+    h5 {
+      color: #c6c6c6 !important;
+      &:hover {
+        color: white !important;
+      }
+    }
+    .icon-list {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 0.4rem;
+      svg {
+        font-size: 14px;
+      }
+      .lists-wrapper {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+@import '/styles/config';
+.experience-container {
+  border-radius: 40px;
+  border: 1px solid #d9d6d6;
+  transition: all 0.2s ease-in-out;
+
+  .experiencecard-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    .experiencecard-leftside {
+      max-width: 504px;
+      padding-left: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      align-self: center;
+      .techpart-wrapper {
+        display: flex;
+        gap: 50px;
+      }
+      .github {
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+      }
+      .button-wrapper {
+        display: flex;
+        gap: 24px;
+      }
+    }
+    .experiencecard-img-side {
+      display: flex;
+      img {
+        width: 100%;
+        border-radius: 40px;
+        transition: all 0.2s ease-in-out;
+      }
+    }
+  }
+  &:hover {
+    border-radius: 30px;
+    background: #ebedfe;
+    .experiencecard-wrapper {
+      h2 {
+        color: var(--color-purple-primary);
+      }
+      .experiencecard-img-side {
+        img {
+          border-radius: 30px;
+        }
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .experience-container {
+    .experiencecard-wrapper {
+      grid-template-columns: unset;
+      gap: 20px;
+      display: flex;
+      flex-direction: column-reverse;
+      .experiencecard-img-side {
+        width: 100%;
+      }
+      .experiencecard-leftside {
+        max-width: unset;
+        display: flex;
+        padding: 0px 0px 10px 10px;
+        flex-direction: column;
+        gap: 13px;
+        align-self: flex-start;
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .experience-container {
+    border-radius: 20px;
+    .experiencecard-wrapper {
+      gap: 10px;
+      .experiencecard-leftside {
+        gap: 10px;
+        .github {
+          display: none;
+        }
+        p {
+          display: none;
+        }
+      }
+      .experiencecard-img-side {
+        img {
+          border-radius: 20px;
+        }
+      }
+    }
+    &:hover {
+      border-radius: 10px;
+
+      .experiencecard-wrapper {
+        .experiencecard-img-side {
+          img {
+            border-radius: 10px;
+          }
+        }
+      }
+    }
+  }
+}

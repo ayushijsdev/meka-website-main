@@ -1,0 +1,33 @@
+@import '/styles/config';
+.mobileTitle {
+  max-width: 737px;
+}
+.mobile-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #d4eef3 0%,
+      #d7eaef 24.83%,
+      #e2ecf0 52.96%,
+      #e9e2f1 76.92%,
+      #deceec 100%
+    );
+}
+.mobile-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@include on(tablet) {
+  .mobile-container {
+    gap: 80px;
+  }
+}
+@include on(mobile) {
+  .mobile-container {
+    gap: 40px;
+  }
+  .featuredev {
+    display: none !important;
+  }
+}

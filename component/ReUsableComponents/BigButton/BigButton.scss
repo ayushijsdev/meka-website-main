@@ -1,0 +1,71 @@
+@import '/styles/config';
+
+.btn {
+  &-container,
+  &--big {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &-container {
+    @include on('laptop') {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+
+  &--big {
+    width: 644px;
+    height: 230px;
+
+    border: none;
+    border-radius: 48px;
+
+    color: #fff;
+    font-family: 'Rubik';
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 40px;
+
+    @include on('xtablet') {
+      width: calc(100% - 40px);
+    }
+
+    @include on('mobile') {
+      height: 202px;
+      font-size: 18px;
+    }
+  }
+
+  &-text {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7.5px 10px;
+    transition: all 0.3s ease-out;
+    border-radius: 20px;
+
+    @include on('mobile') {
+      gap: 20px;
+    }
+  }
+
+  &-arrow {
+    @include on('xtablet') {
+      width: 13px;
+    }
+  }
+
+  &--big:hover .btn-text {
+    background-color: rgba($color: white, $alpha: 0.2);
+  }
+
+  &--big:first-of-type {
+    margin-right: 30px;
+
+    @include on('laptop') {
+      margin: 0;
+    }
+  }
+}

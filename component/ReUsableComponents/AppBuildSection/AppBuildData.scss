@@ -1,0 +1,149 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+@import '/styles/config';
+.ApplicationDetailing {
+  padding: 80px 0px;
+  border-radius: 20px;
+  background: var(--card-background-5, #f5f6fe);
+  @media screen and (max-width: 1280px) {
+    margin: 0px 24px;
+  }
+  @include on(xtablet) {
+    padding: 40px 0px;
+  }
+  @include on(mobile) {
+    padding: 20px 0px;
+    margin: 0px;
+  }
+
+  .AppWidth {
+    max-width: 812px;
+    margin: 0 auto;
+    @include on(tablet) {
+      width: 93.75%;
+    }
+    @include on(xtablet) {
+      width: 93.75%;
+    }
+    .appitem-container {
+      @include on(xtablet) {
+        overflow: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+        &::-webkit-scrollbar {
+          display: none;
+        }
+      }
+
+      .appItems {
+        max-width: 812px;
+        display: flex;
+        justify-content: space-between;
+        margin: 0 auto 40px;
+        align-items: baseline;
+        @include on(xtablet) {
+          max-width: 712px;
+          gap: 20px;
+        }
+
+        @media screen and (max-width: $large) {
+          order: 1;
+          display: flex;
+        }
+        @media screen and (max-width: $medium) {
+          justify-content: space-between;
+        }
+        p {
+          color: var(--text-color);
+          cursor: pointer;
+          padding: 10px 20px;
+          border-radius: 24px;
+
+          &.appItemActive {
+            background: #324ff1;
+            border-radius: 24px;
+            color: white;
+            padding: 10px 20px;
+          }
+        }
+      }
+    }
+    .contentContainer {
+      display: flex;
+      justify-content: space-between;
+      @include on(xtablet) {
+        flex-direction: column-reverse;
+      }
+      @media screen and (max-width: $medium) {
+        flex-direction: column;
+      }
+
+      .developInfo {
+        width: 60%;
+        @include on(xtablet) {
+          width: auto;
+        }
+
+        @media screen and (max-width: $medium) {
+          order: 2;
+          max-width: fit-content;
+        }
+
+        p {
+          margin: 0;
+          font-weight: 400;
+          color: var(--text-color);
+        }
+
+        div {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin-top: 40px;
+          @include on(tablet) {
+            margin-top: 30px;
+          }
+          @include on(mobile) {
+            margin-top: 20px;
+          }
+
+          p {
+            margin: 0;
+            font-weight: 400;
+          }
+        }
+        h3 {
+          margin: 0;
+        }
+      }
+      .developAvgTime {
+        @include on(xtablet) {
+          display: flex;
+          justify-content: space-around;
+        }
+        @include on(mobile) {
+          flex-direction: column;
+        }
+        @media screen and (max-width: $medium) {
+          display: flex;
+          justify-content: space-evenly;
+          order: 1;
+        }
+        div {
+          margin-bottom: 20px;
+          h3 {
+            margin: 0;
+            color: var(--black-txt-color);
+          }
+          p {
+            margin: 0;
+            color: var(--color-txt-light);
+          }
+        }
+      }
+    }
+  }
+}

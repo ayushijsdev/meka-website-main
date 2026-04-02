@@ -1,0 +1,127 @@
+@import '/styles/config';
+.reactjstechlogo-wrapper {
+  display: flex;
+  max-width: 1266px;
+  margin: auto;
+  flex-direction: column;
+
+  .reactjstechlogo-leftside {
+    max-width: 1101px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+
+    .first-row {
+      h3 {
+        margin-bottom: 40px;
+      }
+
+      .logos {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+
+        .logo {
+          border-radius: 20px;
+          background: #fff;
+          box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+          width: 100px;
+          height: 100px;
+          display: grid;
+          place-items: center;
+          margin: 0 auto;
+          margin-bottom: 10px;
+          transition: all 0.1s ease-in;
+        }
+        h4 {
+          text-align: center;
+        }
+      }
+    }
+    .primary-logos {
+      display: flex;
+      justify-content: space-between;
+
+      &:nth-of-type(1) {
+        width: 42.4%;
+      }
+      &:nth-of-type(2) {
+        width: 48.5%;
+      }
+    }
+
+    &:first-of-type {
+      .primary-logos {
+        .first-row {
+          .logos {
+            gap: 30px;
+
+            .logo-title {
+              width: 113px;
+            }
+          }
+        }
+      }
+    }
+  }
+  .reactjs-logo-tabletside {
+    display: none;
+  }
+}
+
+@include on(tablet) {
+  .reactjstechlogo-wrapper {
+    .reactjstechlogo-leftside {
+      display: none;
+    }
+
+    .reactjs-logo-tabletside {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .first-row {
+        h3 {
+          margin-bottom: 40px;
+        }
+        .logos {
+          display: flex;
+          gap: 30px;
+          flex-wrap: wrap;
+
+          .logo {
+            border-radius: 20px;
+            background: #fff;
+            box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+            width: 100px;
+            height: 100px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 10px;
+            @include on(mobile) {
+              width: 80px;
+              height: 80px;
+            }
+          }
+
+          h4 {
+            text-align: center;
+          }
+        }
+      }
+
+      .primary-logos {
+        display: flex;
+        gap: 70px;
+        flex-wrap: wrap;
+      }
+    }
+  }
+}
+
+.logo-title {
+  width: 100px;
+
+  @include on(mobile) {
+    width: 80px;
+  }
+}

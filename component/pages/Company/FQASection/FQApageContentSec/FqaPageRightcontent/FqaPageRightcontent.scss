@@ -1,0 +1,52 @@
+@import '/styles/config';
+.fqapage-rightside-wrapper {
+  margin-top: 80px;
+  @include on(tablet) {
+    display: none;
+  }
+  h1 {
+    margin-bottom: 40px;
+  }
+  .rightside-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    .right-side-contents {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      cursor: pointer;
+      &.active {
+        color: var(--color-purple-primary);
+        .dot {
+          background-color: var(--color-purple-primary);
+        }
+      }
+      .dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 6px;
+        background: #dcdcdc;
+      }
+    }
+    .content-lists {
+      margin-left: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 13px;
+      .content-list {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        .dot1 {
+          width: 12px;
+          height: 12px;
+          border-radius: 6px;
+          border: 2px solid #dcdcdc;
+        }
+      }
+    }
+  }
+}

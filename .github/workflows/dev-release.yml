@@ -1,0 +1,52 @@
+name: Deploy App
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, meka]
+
+    defaults:
+      run:
+        working-directory: /home/ubuntu/meka-website
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Setup swapfile (only if not exists)
+        run: |
+          if [ ! -f /swapfile ]; then
+            sudo fallocate -l 4G /swapfile
+            sudo chmod 600 /swapfile
+            sudo mkswap /swapfile
+            sudo swapon /swapfile
+          else
+            echo "Swapfile already exists, skipping creation."
+          fi
+
+      - name: Reset and pull latest code
+        run: |
+          git reset --hard
+          git pull origin main
+
+      - name: Build Next.js app
+        run: npm run build
+
+      - name: Restart PM2 app
+        run: |
+          pm2 delete meka-dev || true
+          pm2 start "npm run start" --name meka-dev --time
+          pm2 save
+          pm2 status

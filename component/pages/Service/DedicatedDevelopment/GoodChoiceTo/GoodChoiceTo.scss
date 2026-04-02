@@ -1,0 +1,60 @@
+@import '/styles/config';
+.goodchoice-container {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+
+  h2 {
+    max-width: 529px;
+    margin-bottom: 60px;
+  }
+  .goodChoice-Info-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 50px;
+    .goodchoice-info {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+
+      img {
+        width: 36px;
+        height: 36px;
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .goodchoice-container {
+    h2 {
+      margin-bottom: 40px;
+    }
+    .goodChoice-Info-wrapper {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+}
+@include on(mobile) {
+  .goodchoice-container {
+    padding: 0px 16px;
+    h2 {
+      margin-bottom: 20px;
+    }
+    .goodChoice-Info-wrapper {
+      gap: 20px;
+      .goodchoice-info {
+        gap: 24px;
+        h3 {
+          width: auto;
+        }
+        img {
+          width: 24px;
+          height: 24px;
+        }
+      }
+    }
+  }
+}

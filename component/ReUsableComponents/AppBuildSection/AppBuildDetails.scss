@@ -1,0 +1,60 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+@import '/styles/config';
+.AppBuildContainer {
+  margin-bottom: 40px;
+  @media screen and (max-width: $extra-medium) {
+    margin-bottom: 20px;
+  }
+  .text-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media screen and (max-width: 1280px) {
+      padding: 0px 24px;
+    }
+
+    @media screen and (max-width: 600px) {
+      flex-direction: column;
+      padding: 0px 16px;
+      gap: 10px;
+      align-items: start;
+    }
+  }
+  h2 {
+    max-width: 719px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--text-color);
+    @include on(tablet) {
+      // max-width: 382px;
+    }
+
+    @media screen and (max-width: $extra-medium) {
+      max-width: unset;
+    }
+  }
+  p {
+    color: var(--text-color);
+    margin: 0;
+    width: 38%;
+    @include on(tablet) {
+      max-width: 297px;
+      width: auto;
+    }
+
+    @media screen and (max-width: 600px) {
+      max-width: 350px;
+    }
+    @include on(mobile) {
+      width: auto;
+    }
+    @media screen and (max-width: $extra-medium) {
+      width: auto;
+    }
+  }
+}

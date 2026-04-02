@@ -1,0 +1,90 @@
+@import '/styles/config';
+.erp-lifecycle-wrapper {
+  .erp-lifecycle-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+    max-width: 1266px;
+    margin: auto;
+
+    // h2 {
+    //   // order: 1;
+    // }
+
+    // .content_para {
+    //   // order: 2;
+    // }
+
+    @media (max-width: 1280px) {
+      padding: 0px 24px;
+    }
+    h2 {
+      max-width: 398px;
+    }
+    p {
+      max-width: 560px;
+
+      @include on('xlaptop') {
+        max-width: unset;
+        width: 50%;
+      }
+
+      @include on('tablet') {
+        max-width: 560px;
+        width: unset;
+      }
+    }
+  }
+
+  .lifecycle-content-wrapper {
+    display: flex;
+    align-items: center;
+    max-width: 1598px;
+    justify-content: space-between;
+    margin-left: calc((100vw - 1266px) / 2);
+    margin-top: 80px;
+    @media (max-width: 1280px) {
+      // display: none;
+      margin-left: 24px;
+    }
+  }
+}
+@include on(tablet) {
+  .erp-lifecycle-wrapper {
+    .lifecycle-content-wrapper {
+      margin-top: 40px;
+    }
+
+    .erp-lifecycle-text-wrapper {
+      flex-direction: column;
+      align-items: flex-start;
+      h2 {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .erp-lifecycle-wrapper {
+    .erp-lifecycle-text-wrapper {
+      padding: 0px 16px;
+
+      margin-bottom: 20px;
+
+      // .content_para {
+      //   // order: 2;
+      // }
+
+      // h2 {
+      //   margin-bottom: 10px;
+      //   // order: 1;
+      // }
+    }
+    .lifecycle-content-wrapper {
+      // margin-top: 24px;
+      margin: 0;
+      padding: 0px 0px 0px 16px;
+    }
+  }
+}

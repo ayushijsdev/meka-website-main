@@ -1,0 +1,85 @@
+@import '/styles/config';
+
+.menubar {
+  &__container {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+
+    @include on('xlaptop') {
+      margin-top: 60px;
+      width: 90%;
+      justify-content: flex-start;
+    }
+
+    @include on('mobile') {
+      margin-top: 40px;
+      width: 100%;
+    }
+  }
+
+  & {
+    width: 1266px;
+    display: flex;
+    justify-content: space-between;
+
+    @include on('xlaptop') {
+      justify-content: flex-start;
+      gap: 54px;
+      width: 70%;
+      flex-wrap: wrap;
+    }
+
+    @include on('mobile') {
+      width: 100%;
+      gap: 44px;
+    }
+  }
+
+  &__menus,
+  &__actions {
+    display: flex;
+    gap: 37px;
+  }
+
+  &__menus {
+    @include on('tablet') {
+      order: 2;
+    }
+
+    @include on('mobile') {
+      width: 100%;
+      justify-content: space-between;
+      gap: 0;
+    }
+  }
+
+  &__actions {
+    @include on('tablet') {
+      order: 1;
+      flex-wrap: wrap;
+    }
+
+    @include on('mobile') {
+      gap: 30px;
+    }
+  }
+
+  &__menu,
+  &__action {
+    font-family: 'rubik';
+    line-height: 27px;
+    font-size: 18px;
+    background-color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 10.5px;
+    cursor: pointer;
+
+    @include on('mobile') {
+      font-size: 12px;
+      line-height: 18px;
+    }
+  }
+}

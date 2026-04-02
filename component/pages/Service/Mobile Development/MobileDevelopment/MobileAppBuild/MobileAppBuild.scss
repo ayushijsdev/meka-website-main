@@ -1,0 +1,8 @@
+@import '/styles/config';
+.iOSBuildContainer {
+  max-width: 1266px;
+  margin: auto;
+  @include on(tablet) {
+    margin: 0px;
+  }
+}

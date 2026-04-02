@@ -1,0 +1,49 @@
+@import '/styles/config';
+.desgintoollogo-wrapper {
+  h3 {
+    margin-bottom: 30px;
+  }
+  .toollogos-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    .toollogo-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+  }
+}
+@include on(tablet) {
+  .desgintoollogo-wrapper {
+    .toollogos-wrapper {
+      flex-direction: row;
+      flex-wrap: wrap;
+      .toollogo-wrapper {
+        flex-direction: column;
+        gap: 20px;
+        max-width: 100px;
+        h4 {
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .desgintoollogo-wrapper {
+    h3 {
+      margin-bottom: 10px;
+    }
+    .toollogos-wrapper {
+      gap: 30px;
+      .toollogo-wrapper {
+
+        img {
+          height: 80px;
+          width: 80px;
+        }
+      }
+    }
+  }
+}

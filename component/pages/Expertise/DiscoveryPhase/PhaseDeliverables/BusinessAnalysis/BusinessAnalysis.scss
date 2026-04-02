@@ -1,0 +1,77 @@
+@import '/styles/config';
+
+.business-analysis-wrapper {
+  border-radius: 40px 0px 0px 40px;
+  background: #f8f8fb;
+  .analysis-container {
+    max-width: 1200px;
+    padding: 50px 0px 30px 50px;
+    .analysis-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      .prev-next {
+        display: flex;
+        gap: 13px;
+        h3 {
+          color: #dcdcdc;
+          cursor: pointer;
+          &:hover {
+            color: #0061f2;
+          }
+        }
+      }
+    }
+    .analysis-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 40px;
+      .analysis-data-container {
+        display: flex;
+        gap: 10px;
+        .number {
+          border-radius: 20px;
+          background: #0061f2;
+          width: 40px;
+          height: 40px;
+          display: grid;
+          place-items: center;
+          color: #ffffff;
+          @include on(tablet) {
+            width: 30px;
+            height: 30px;
+          }
+        }
+        .analysis-content {
+          width: 80%;
+          h2 {
+            margin-bottom: 10px;
+          }
+        }
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .business-analysis-wrapper {
+    // max-width: 768px;
+    border-radius: 0px;
+    .analysis-container {
+      margin: auto;
+      padding: 50px 0px 50px 24px;
+      .analysis-wrapper {
+        grid-template-columns: 1fr;
+        @include on(mobile) {
+          gap: 10px;
+        }
+      }
+      @include on(mobile) {
+        padding: 20px 0px 20px 16px;
+      }
+    }
+    @include on(mobile) {
+      border-radius: 0px;
+    }
+  }
+}

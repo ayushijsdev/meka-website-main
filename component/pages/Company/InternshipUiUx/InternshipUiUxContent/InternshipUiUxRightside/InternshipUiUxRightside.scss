@@ -1,0 +1,155 @@
+@import '/styles/config';
+.rightside-conetnt-wrapper {
+  max-width: 400px;
+  @include on(tablet) {
+    margin: auto;
+  }
+  @include on(mobile) {
+    width: 100%;
+    max-width: unset;
+  }
+  .join-company-box-wrapper {
+    padding: 40px;
+    border-radius: 18px;
+    background: #f6f6f6;
+    @include on(mobile) {
+      border-radius: 0px;
+      padding: 40px 16px;
+    }
+    .hr-detail {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      img {
+        width: 90px;
+        height: 90px;
+        @include on(mobile) {
+          width: 90px;
+          height: 90px;
+        }
+      }
+      .name-position {
+        h4 {
+          color: #878787;
+        }
+      }
+    }
+    h1 {
+      margin: 30px 0px 52px 0px;
+      @include on(mobile) {
+        margin: 20px 0px 40px 0px;
+      }
+    }
+    h4 {
+      color: #949ca8;
+    }
+    p {
+      color: #949ca8;
+      &:last-child {
+        margin-top: 40px;
+      }
+      .link {
+        color: var(--color-purple-primary);
+      }
+    }
+  }
+}
+
+.form__group {
+  position: relative;
+  padding: 15px 0 0;
+  margin-bottom: 30px;
+  @include on(xtablet) {
+    width: 100%;
+  }
+  @include on(mobile) {
+    margin-bottom: 20px;
+  }
+}
+
+.form__field {
+  font-family: inherit;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #515151;
+  outline: 0;
+  font-weight: 400;
+  padding: 7px 0;
+  background: transparent;
+  transition: border-color 0.2s;
+  font-size: 18px;
+
+  &::placeholder {
+    color: transparent;
+  }
+
+  &:placeholder-shown ~ .form__label {
+    cursor: text;
+    top: 20px;
+    font-size: 18px;
+    @include on(mobile) {
+      font-size: 12px;
+    }
+  }
+}
+
+.form__label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  transition: 0.2s;
+  font-size: 12px;
+  color: #515151;
+}
+
+.form__field:focus {
+  ~ .form__label {
+    position: absolute;
+    top: 0;
+    display: block;
+    transition: 0.2s;
+    font-size: 12px;
+    font-weight: 400;
+  }
+  padding-bottom: 6px;
+  font-weight: 400;
+  border-width: 1px;
+  border-image-slice: 1;
+}
+
+.form__field {
+  &:required,
+  &:invalid {
+    box-shadow: none;
+  }
+}
+.file-upload {
+  margin-left: auto;
+  margin: 20px 0px 40px 0px;
+  @include on(mobile) {
+    margin: 20px 0px 20px 0px;
+  }
+  label {
+    gap: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    .i {
+      font-size: 10px;
+    }
+  }
+
+  input[type='file'] {
+    display: none;
+  }
+  p {
+    color: #878787;
+  }
+}
+.btnExtraclassA {
+  width: 100% !important;
+}
+h5 {
+  color: red;
+}

@@ -1,0 +1,51 @@
+@import '/styles/config';
+.recognition-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+    margin: 0px;
+  }
+  .recognition-text-wrapper {
+    margin-bottom: 40px;
+    max-width: 576px;
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+  .recognization-logo-wrapper {
+    overflow: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+    .recognitionlogo-container {
+      display: flex;
+      gap: 30px;
+    }
+  }
+}
+@include on(tablet) {
+  .recognition-wrapper {
+    padding: 0px 24px;
+
+    .recognition-text-wrapper {
+      margin-bottom: 40px;
+    }
+    .recognitionlogo-container {
+      max-width: 1266px;
+    }
+  }
+}
+@include on(mobile) {
+  .recognition-wrapper {
+    padding: 0px 16px;
+    .recognition-text-wrapper {
+      width: auto;
+    }
+    .recognitionlogo-container {
+      gap: 10px !important;
+    }
+  }
+}

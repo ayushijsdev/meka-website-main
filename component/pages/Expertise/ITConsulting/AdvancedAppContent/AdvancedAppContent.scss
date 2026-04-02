@@ -1,0 +1,97 @@
+@import '/styles/config';
+.Advanced-app-content-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  @media screen and (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .advanced-content-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    h2 {
+      max-width: 541px;
+    }
+    p {
+      max-width: 487px;
+    }
+  }
+  .app-contents-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    // max-width: 1216px;
+    row-gap: 60px;
+
+    .app-content-wrapper {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      justify-self: center;
+      .dot {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background-color: var(--color-purple-primary);
+      }
+      .content-text {
+        max-width: 440px;
+
+        p {
+          max-width: 351px;
+        }
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .Advanced-app-content-wrapper {
+    gap: 40px;
+    .advanced-content-text-wrapper {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .app-contents-wrapper {
+      grid-template-columns: 1fr;
+      row-gap: 20px;
+
+      .app-content-wrapper {
+        justify-self: flex-start;
+        .content-text {
+          max-width: unset;
+          width: 100%;
+          p {
+            max-width: unset;
+          }
+          h2 {
+            margin-bottom: 20px;
+          }
+        }
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .Advanced-app-content-wrapper {
+    padding: 0px 16px;
+    .app-contents-wrapper {
+      width: auto;
+      .app-content-wrapper {
+        gap: 10px;
+        .dot {
+          width: 15px;
+          height: 15px;
+        }
+
+        .content-text {
+          h2 {
+            margin-bottom: 10px;
+          }
+        }
+      }
+    }
+  }
+}

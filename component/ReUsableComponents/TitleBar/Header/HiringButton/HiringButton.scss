@@ -1,0 +1,25 @@
+@import '/styles/config';
+.hiringbutton-wrapper {
+  width: fit-content;
+  padding: 0px 10px;
+  gap: 10px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #324ff1;
+  background: #d6dcfc;
+  @include on(mobile) {
+    height: 18px;
+  }
+  &:hover {
+    background: #324ff1;
+    color: var(--color-white);
+  }
+  h4 {
+    line-height: 27px;
+    @include on(mobile) {
+      line-height: 0px;
+    }
+  }
+}

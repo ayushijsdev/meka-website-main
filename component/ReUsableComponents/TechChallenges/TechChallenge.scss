@@ -1,0 +1,74 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+$extra-large: 1200px;
+
+.techChallengeContainer {
+  max-width: 1320px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(
+    265.73deg,
+    #4c22d4 1.83%,
+    #0a64d4 33.5%,
+    #07a0ef 65.82%,
+    #01c4e8 97.32%
+  );
+  border-radius: 60px;
+  padding: 100px 120px;
+  margin: auto;
+  @media screen and (max-width: 1316px) {
+    border-radius: 0px;
+    margin: 0px;
+    padding: 80px 2vw;
+  }
+
+  @media screen and (max-width: 992px) {
+    padding: 53px 71px;
+    max-width: 1200px;
+    display: block !important;
+  }
+  @media screen and (max-width: $extra-medium) {
+    padding: 47px 16px;
+  }
+  h2 {
+    font-weight: 600;
+    max-width: 309px;
+    color: var(--color-white);
+    // @media screen and (max-width: $extra-large) {
+    //   // max-width: unset;
+    // }
+    @media screen and (max-width: $large) {
+      margin-bottom: 34px;
+      max-width: unset;
+      width: 76%;
+    }
+    @media screen and (max-width: $extra-medium) {
+      margin-bottom: 20px;
+    }
+  }
+
+  p {
+    max-width: 397px;
+    margin: 0;
+    font-weight: 400;
+    color: var(--color-white);
+    @media screen and (max-width: $large) {
+      margin-bottom: 34px;
+      max-width: unset;
+      width: 70%;
+    }
+    @media screen and (max-width: $medium) {
+      width: 72.5%;
+    }
+    @media screen and (max-width: $extra-medium) {
+      margin-bottom: 20px;
+    }
+    @media screen and (max-width: $small) {
+      width: 95%;
+    }
+  }
+}

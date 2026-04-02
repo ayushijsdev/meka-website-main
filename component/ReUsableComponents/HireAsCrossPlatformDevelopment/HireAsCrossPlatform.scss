@@ -1,0 +1,50 @@
+@import '/styles/config';
+.hireascrossplatform-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+
+  h1 {
+    // max-width: 819px;
+  }
+  .info {
+    width: 55.66%;
+  }
+  .memberdetailspart-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 80px;
+  }
+}
+
+@include on(tablet) {
+  .hireascrossplatform-wrapper {
+    padding: 0px 24px;
+    h1 {
+      width: auto;
+      margin-bottom: 20px;
+    }
+    p {
+      width: auto;
+    }
+    .memberdetailspart-container {
+      flex-direction: column-reverse;
+      margin-top: 40px;
+      gap: 40px;
+    }
+  }
+}
+@include on(mobile) {
+  .hireascrossplatform-wrapper {
+    padding: 0px 16px;
+
+    h1 {
+      margin-bottom: 10px;
+    }
+    .memberdetailspart-container {
+      margin-top: 20px;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+.frontend-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #b5e0eb 0%,
+      #c3e8f1 24.83%,
+      #dbeaef 52.96%,
+      #e2e7ee 76.92%,
+      #cfd3f4 100%
+    );
+}
+.frontend-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@media screen and (max-width: 768px) {
+  .frontend-container {
+    gap: 80px;
+  }
+}
+@media screen and (max-width: 360px) {
+  .frontend-container {
+    gap: 40px;
+  }
+}

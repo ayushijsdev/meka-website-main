@@ -1,0 +1,107 @@
+@import '/styles/config';
+.product-process-content-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  .content-header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    position: relative;
+
+    h4.content_para.fw-4 {
+      @include on('tablet') {
+        min-width: 130px;
+        font-size: 15px;
+        line-height: 22px;
+      }
+
+      @include on('mobile') {
+        min-width: 105px;
+        position: absolute;
+        top: 8px; // 50%  line-height
+        right: 0;
+        font-size: 12px;
+        line-height: 18px;
+      }
+    }
+
+    @include on(mobile) {
+      margin-top: 20px;
+    }
+    .title-info {
+      max-width: 569px;
+      margin-bottom: 40px;
+      @include on(mobile) {
+        margin-bottom: 20px;
+      }
+
+      h2.sub_header_font.fw-6 {
+        @include on('xtablet') {
+          margin-bottom: 12px;
+          font-size: 20px;
+          line-height: 30px;
+        }
+      }
+
+      .content_para {
+        width: 75%;
+
+        @include on('xtablet') {
+          line-height: 18px;
+          font-size: 12px;
+        }
+
+        @media screen and (max-width: 400px) {
+          width: 100%;
+        }
+      }
+
+      h2 {
+        margin-bottom: 20px;
+        @include on(mobile) {
+          margin-bottom: 10px;
+        }
+      }
+    }
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    @include on(tablet) {
+      gap: 1rem;
+    }
+    @media screen and (max-width: 607px) {
+      grid-template-columns: auto;
+    }
+    @include on(mobile) {
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .card {
+      border-radius: 36px;
+      background: #fff;
+      padding: 22px;
+      border: none;
+      width: 85%;
+      @include on(tablet) {
+        width: auto;
+      }
+
+      ul {
+        li {
+          font-size: 16px;
+          font-weight: normal;
+          line-height: normal;
+          margin-left: 1rem;
+          margin-bottom: 10px;
+          &:last-child {
+            margin-bottom: 0px;
+          }
+          &:first-child {
+            margin-top: 10px;
+          }
+        }
+      }
+    }
+  }
+}

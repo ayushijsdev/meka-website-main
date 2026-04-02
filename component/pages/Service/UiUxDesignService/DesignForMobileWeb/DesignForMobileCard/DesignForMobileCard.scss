@@ -1,0 +1,67 @@
+@import '/styles/config';
+.Designcard-wrapper {
+  // width: 25.35%;
+  max-width: 371px;
+  border-radius: 18px;
+  background: #05c;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  justify-content: space-between;
+  transition: all 0.3s ease-in-out;
+  h3 {
+    color: #fff;
+  }
+  p {
+    color: #fff;
+  }
+  img {
+    width: 100%;
+  }
+  button {
+    border-radius: 24px;
+    border: 1px solid #fff;
+    display: flex;
+    padding: 10px 20px;
+    color: #fff;
+    background-color: transparent;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    margin-top: 20px;
+  }
+  &:hover {
+    background: #039;
+  }
+}
+@include on(tablet) {
+  .Designcard-wrapper {
+    max-width: unset;
+    flex-direction: row;
+    gap: 20px;
+    img {
+      width: 50%;
+    }
+    .card-text-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: center;
+    }
+    button {
+      margin-top: 0px;
+    }
+  }
+}
+@include on(mobile) {
+  .Designcard-wrapper {
+    flex-direction: column;
+    padding: 10px;
+    .card-text-wrapper {
+      gap: 10px;
+    }
+    img {
+      width: 100%;
+    }
+  }
+}

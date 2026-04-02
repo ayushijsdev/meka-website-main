@@ -1,0 +1,118 @@
+@import '/styles/config';
+.Latest-insights {
+  display: none;
+}
+.wrapper-blogger {
+  overflow-x: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  .blogsection-wrapper {
+    max-width: 1266px;
+
+    @media (max-width: 1280px) {
+      padding: 0px 0px 0px 24px !important;
+    }
+    margin: auto;
+
+    @include on(tablet) {
+      margin: 0px;
+    }
+
+    @include on(mobile) {
+      padding: 0px 0 0 16px !important;
+      margin-right: 16px;
+      overflow: hidden;
+    }
+
+    .blogcard-container {
+      display: flex;
+      gap: 30px;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+
+      @include on(mobile) {
+        gap: 10px;
+      }
+    }
+  }
+}
+.text-wrapper-blog {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: auto;
+  max-width: 1266px;
+  margin-bottom: -80px;
+  h2 {
+    max-width: 643px;
+    @include on(tablet) {
+      max-width: 504px;
+    }
+  }
+
+  @include on(tablet) {
+    margin-bottom: -40px;
+    padding: 0px 24px;
+  }
+  @include on(mobile) {
+    padding: 0px 16px;
+    margin-bottom: -20px !important;
+  }
+
+  .explore-btn {
+    @media screen and (max-width: 648px) {
+      display: none;
+    }
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .text-wrapper-blog {
+    padding: 0px 24px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .Latest-insights {
+    display: block;
+    font-size: 40px;
+    line-height: 60px;
+    font-weight: 600;
+  }
+  .blogsection-wrapper {
+    margin-bottom: 80px;
+    @include on(mobile) {
+      margin-bottom: 0px;
+    }
+  }
+  .text-wrapper-blog {
+    margin-bottom: -40px;
+
+    .title {
+      display: block;
+    }
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .Latest-insights {
+    margin-bottom: 0px;
+    font-size: 22px;
+  }
+
+  .text-wrapper-blog {
+    margin-bottom: -20px;
+    padding: 0px 16px;
+    .button {
+      display: none;
+    }
+    .title {
+      font-size: 22px;
+    }
+  }
+}

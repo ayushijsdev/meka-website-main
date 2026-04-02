@@ -1,0 +1,97 @@
+@import '/styles/config';
+.footeritemlist-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+  .TabViewFooter {
+    width: 22%;
+    h1 {
+      margin-bottom: 20px;
+    }
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      li {
+        list-style: none;
+        color: #c6c6c6;
+        &:hover {
+          color: white;
+        }
+      }
+    }
+  }
+}
+.footeritem-tablet-wrapper {
+  display: none;
+}
+.footermobile-wrapper {
+  display: none;
+}
+@include on(tablet) {
+  .footeritemlist-container {
+    display: none;
+  }
+  .footeritem-tablet-wrapper {
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    // @include on(xtablet) {
+    //   margin-top: 80px;
+    // }
+
+    .footer-tab-link {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2rem;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      li {
+        list-style: none;
+        color: #c6c6c6;
+        &:hover {
+          color: white;
+        }
+      }
+    }
+    .mail-ofcadd-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 1rem;
+
+      .list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+      h2,
+      h4 {
+        color: #c6c6c6;
+      }
+    }
+  }
+  .footermobile-wrapper {
+    display: none;
+  }
+}
+@include on(mobile) {
+  .footeritem-tablet-wrapper {
+    display: none;
+  }
+  .footeritem-tablet-wrapper {
+    display: none;
+  }
+  .footermobile-wrapper {
+    display: block;
+    margin-top: 40px;
+  }
+}

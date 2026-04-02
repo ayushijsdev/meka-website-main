@@ -1,0 +1,69 @@
+@import '/styles/config';
+.buttonA {
+  button {
+    border-radius: 24px;
+    background: var(--color-purple-primary);
+    padding: 10px 20px;
+    border: none;
+    color: var(--color-white);
+    cursor: pointer;
+    transition: 0.3s;
+    &:hover {
+      box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.3);
+    }
+
+    @include on(tablet) {
+      margin-bottom: auto;
+    }
+    @include on(mobile) {
+      padding: 6px 10px;
+    }
+  }
+}
+.button-white {
+  button {
+    color: #324ff1;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    width: fit-content;
+    text-wrap: nowrap;
+    cursor: pointer;
+    transition: 0.3s;
+    &:hover {
+      box-shadow: 0px 0px 20px 0px rgba(255, 255, 255, 0.5);
+    }
+    @include on(mobile) {
+      padding: 6px 10px;
+    }
+  }
+}
+.explore_btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: fit-content;
+  background: #a1aef9;
+  border-radius: 24px;
+  padding: 10px 20px;
+  cursor: pointer;
+  gap: 10px;
+  transition: 0.3s;
+  .svg {
+    color: #324ff1;
+  }
+  &:hover {
+    box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.25);
+  }
+  h5 {
+    margin: 0;
+    color: #324ff1;
+    font-weight: 400;
+    text-wrap: nowrap;
+  }
+  @include on(mobile) {
+    padding: 6px 10px;
+  }
+}

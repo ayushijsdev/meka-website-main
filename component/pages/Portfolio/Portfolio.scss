@@ -1,0 +1,50 @@
+@import '/styles/config';
+
+.portfolio {
+  &-header {
+    background: (
+      linear-gradient(
+        97deg,
+        #efefee 3.36%,
+        #e6ece4 26.93%,
+        #d8ecd8 53.61%,
+        #cbebcd 76.35%,
+        #bfe8c3 98.25%
+      )
+    );
+  }
+
+  &-container {
+    display: flex;
+    flex-direction: column;
+    gap: 140px;
+    padding: 0px 15px;
+
+    @include on('xtablet') {
+      gap: 80px;
+    }
+
+    @include on('mobile') {
+      gap: 40px;
+    }
+  }
+}
+
+.btn-bg {
+  &--1,
+  &--2 {
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  &--1 {
+    background-image: url('../../../public/images/big_btn_1.svg');
+  }
+
+  &--2 {
+    background-image: url('../../../public/images/big_btn_2.svg');
+    @include on('mobile') {
+      background-position: right;
+    }
+  }
+}

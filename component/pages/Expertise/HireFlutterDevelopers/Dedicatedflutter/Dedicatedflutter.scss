@@ -1,0 +1,62 @@
+@import '/styles/config';
+.dedicatedreactjs-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  @include on(mobile) {
+    padding: 0px 16px;
+  }
+
+  .dedicatedreactjs-text-wrapper {
+    margin-bottom: 60px;
+    max-width: 762px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    @include on(mobile) {
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    p {
+      max-width: 646px;
+    }
+  }
+  .dedicatedreactjs-card-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    @include on(tablet) {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .scalability {
+      background: #fdf8f5;
+    }
+    .scalability-number {
+      background: #f5e6dd;
+    }
+    .improve {
+      background: #f3fafe;
+    }
+    .improve-number {
+      background: #d9ecf8;
+      color: #1c9dee;
+    }
+    .professional {
+      background: #f4f8fd;
+    }
+    .professional-number {
+      background: #e0ecfb;
+      color: #1c9dee;
+    }
+    .requirement {
+      background: #f4f8fd;
+    }
+    .requirement-number {
+      background: #e0ecfb;
+      color: #1c9dee;
+    }
+  }
+}

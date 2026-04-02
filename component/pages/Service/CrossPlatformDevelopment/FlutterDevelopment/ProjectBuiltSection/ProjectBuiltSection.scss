@@ -1,0 +1,65 @@
+@import '/styles/config';
+.projectbuiltsection-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .project-build-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 558px;
+  }
+  .project-build-logos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 32px;
+    row-gap: 40px;
+    img {
+      width: 100%;
+    }
+  }
+}
+
+@include on(tablet) {
+  .projectbuiltsection-wrapper {
+    margin: 0px;
+    padding: 0px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    .project-build-text-wrapper {
+      width: 100%;
+      h1 {
+        max-width: 542px;
+      }
+    }
+    .project-build-logos {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      width: 100%;
+      gap: 1.5rem;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@include on(mobile) {
+  .projectbuiltsection-wrapper {
+    padding: 0px 16px;
+    .project-build-text-wrapper {
+      gap: 10px;
+      h1 {
+        width: auto;
+      }
+    }
+    .project-build-logos {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+}

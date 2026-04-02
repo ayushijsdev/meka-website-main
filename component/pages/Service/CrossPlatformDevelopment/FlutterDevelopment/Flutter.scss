@@ -1,0 +1,30 @@
+@import '/styles/config';
+.flutter-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #e2f3e0 0%,
+      #e2efe1 24.83%,
+      #e2ebe5 52.96%,
+      #cbdde7 76.92%,
+      #baddef 100%
+    );
+}
+.colorclassname {
+  color: var(--text-color);
+}
+.flutter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@include on(tablet) {
+  .flutter-container {
+    gap: 80px;
+  }
+}
+@include on(mobile) {
+  .flutter-container {
+    gap: 40px;
+  }
+}

@@ -1,0 +1,230 @@
+@import '/styles/config';
+.product-process-wrapper {
+  background: #f5f6fe;
+  padding: 66.5px 0px;
+  width: 100%;
+
+  @media screen and (max-width: 1280px) {
+    padding: 66.5px 24px;
+  }
+  @include on(mobile) {
+    padding: 20px 16px;
+  }
+  .product-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1266px;
+    margin: auto;
+    margin-bottom: 40px;
+
+    h2.sub_header_font {
+      @include on('mobile') {
+        // width: 55%;
+      }
+    }
+
+    @include on(mobile) {
+      margin-bottom: 20px;
+    }
+
+    .prev-next {
+      display: flex;
+      gap: 10px;
+      h3 {
+        color: #dcdcdc;
+        cursor: pointer;
+        &:hover {
+          color: var(--color-purple-primary);
+        }
+      }
+    }
+  }
+  .header-wrapper-container {
+    max-width: 1266px;
+    // width: calc(100vw - 48px);
+    overflow: scroll;
+    margin: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+    .header-wrapper {
+      display: flex;
+      min-width: 1266px;
+      justify-content: space-between;
+
+      @media screen and (max-width: 1266px) {
+        margin: 0;
+        min-width: unset;
+        width: calc(100vw - 48px);
+      }
+
+      @include on('mobile') {
+        width: 200vw;
+        height: 120px;
+      }
+
+      .preparation-content {
+        height: 159px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        width: 16.9%;
+        gap: 10px;
+        @include on(mobile) {
+          height: auto;
+        }
+
+        h3 {
+          color: #a1a7b2;
+          &.active {
+            color: var(--color-purple-primary);
+          }
+        }
+
+        .duration-draw {
+          width: 100%;
+          padding: 10px;
+          border-radius: 30px;
+          background-color: #d6dcfc;
+          display: flex;
+          justify-content: space-between;
+
+          &.active {
+            background-color: var(--color-purple-primary);
+          }
+          &:hover {
+            background-color: #848eef;
+          }
+          .dot {
+            width: 10px;
+            height: 10px;
+            background-color: #ffffff;
+            border-radius: 50%;
+
+            @include on('tablet') {
+              width: 5.5px;
+              height: 5.5px;
+            }
+          }
+        }
+        .duration-day {
+          display: flex;
+          justify-content: space-between;
+          h4 {
+            color: #949ca8;
+          }
+        }
+      }
+      .Deep-content {
+        height: 159px;
+        // width: 509px;
+        width: 40.2%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        @include on(mobile) {
+          height: auto;
+        }
+
+        h3 {
+          color: #a1a7b2;
+          &.active {
+            color: var(--color-purple-primary);
+          }
+        }
+        .duration-draw {
+          width: 100%;
+          padding: 10px;
+          border-radius: 30px;
+          background-color: #d6dcfc;
+          display: flex;
+          justify-content: space-between;
+          &.active {
+            background-color: var(--color-purple-primary);
+          }
+          &:hover {
+            background-color: #848eef;
+          }
+          .dot {
+            width: 10px;
+            height: 10px;
+            background-color: #ffffff;
+            border-radius: 50%;
+
+            @include on('tablet') {
+              width: 5.5px;
+              height: 5.5px;
+            }
+          }
+        }
+        .duration-day {
+          display: flex;
+          justify-content: space-between;
+          h4 {
+            color: #949ca8;
+          }
+        }
+      }
+      .solution-content {
+        height: 159px;
+        // width: 416px;
+        width: 32.85%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        gap: 10px;
+        @include on(mobile) {
+          height: auto;
+        }
+
+        h3 {
+          color: #a1a7b2;
+          &.active {
+            color: var(--color-purple-primary);
+          }
+        }
+        .duration-draw {
+          width: 100%;
+          padding: 10px;
+          border-radius: 30px;
+          background-color: #d6dcfc;
+          display: flex;
+          justify-content: space-between;
+          &.active {
+            background-color: var(--color-purple-primary);
+          }
+          &:hover {
+            background-color: #848eef;
+          }
+          .dot {
+            width: 10px;
+            height: 10px;
+            background-color: #ffffff;
+            border-radius: 50%;
+
+            @include on('tablet') {
+              width: 5.5px;
+              height: 5.5px;
+            }
+
+            @include on('mobile') {
+              width: 5.5px;
+              height: 5.5px;
+            }
+          }
+        }
+        .duration-day {
+          display: flex;
+          justify-content: space-between;
+          h4 {
+            color: #949ca8;
+          }
+        }
+      }
+    }
+  }
+}

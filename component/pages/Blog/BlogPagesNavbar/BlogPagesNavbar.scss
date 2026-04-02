@@ -1,0 +1,66 @@
+@import '/styles/config';
+.blog-pages-navbar-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  overflow: scroll;
+  margin: 60px auto 140px auto;
+  @include on(tablet) {
+    margin: 60px auto 80px auto;
+  }
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  @include on(mobile) {
+    padding: 0px 16px;
+    margin: 40px auto 40px auto;
+  }
+
+  .blog-navbar-container {
+    display: flex;
+    justify-content: space-between;
+    min-width: 1266px;
+    .blog-pages-buttons {
+      display: flex;
+      gap: 10px;
+      .pagename-content {
+        button {
+          display: flex;
+          padding: 10px 22.89px 10px 24px;
+          align-items: flex-start;
+          border-radius: 100px;
+          background: #f8f8fb;
+          border: none;
+          &.active {
+            background-color: var(--color-purple-primary);
+            color: white;
+          }
+        }
+      }
+    }
+    .searchbar {
+      border-radius: 100px;
+      background: #f8f8fb;
+      display: flex;
+      width: fit-content;
+      padding: 10px 23.36px 10px 24px;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      input[type='text'] {
+        border: none;
+        background: #f8f8fb;
+        font-size: 16px;
+        width: 7rem;
+        &:focus {
+          outline: none;
+        }
+      }
+      .i {
+        font-size: 16px;
+      }
+    }
+  }
+}

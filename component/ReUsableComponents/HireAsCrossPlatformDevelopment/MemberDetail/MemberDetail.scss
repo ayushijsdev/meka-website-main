@@ -1,0 +1,80 @@
+@import '/styles/config';
+.detailpart-wrapper {
+  width: 28.75%;
+  img {
+    width: 100%;
+  }
+  .name-secialmedia-wrapper {
+    display: flex;
+    justify-content: space-between;
+    h3 {
+      font-weight: 600;
+      color: var(--black-txt-color);
+    }
+    .social-media {
+      display: flex;
+      gap: 10px;
+      .hire-icon {
+        font-size: 20px;
+        color: rgba(0, 0, 0, 1);
+      }
+    }
+  }
+  h2 {
+    font-weight: 400;
+    color: var(--color-txt-ligh);
+  }
+  img {
+    border-radius: 20px;
+  }
+  .member-detail-container {
+    margin-top: 20px;
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+}
+@include on(tablet) {
+  .detailpart-wrapper {
+    .name-secialmedia-wrapper {
+      margin-bottom: 10px;
+    }
+    width: auto;
+    .memberdetail-content {
+      display: flex;
+      gap: 20px;
+      width: auto;
+      img {
+        height: 131px;
+        width: 131px;
+
+        border-radius: 6px;
+      }
+      .member-detail-container {
+        width: 55%;
+        margin-top: 0px;
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .detailpart-wrapper {
+    .memberdetail-content {
+      width: 100%;
+      gap: 10px;
+
+      img {
+        width: 90px;
+        height: 82px;
+      }
+
+      .member-detail-container {
+        width: 100%;
+
+        h2 {
+          margin-bottom: 10px;
+        }
+      }
+    }
+  }
+}

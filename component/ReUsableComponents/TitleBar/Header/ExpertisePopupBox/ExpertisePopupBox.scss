@@ -1,0 +1,67 @@
+@import '/styles/config';
+.expertisepopupbox-wrapper {
+  min-width: 1266px;
+  left: 50%;
+
+  transform: translateX(-50%);
+  position: absolute;
+  top: 9.2rem;
+  z-index: 100;
+  background: var(--color-white);
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.2);
+  border-radius: 50px;
+  padding: 30px 20px;
+
+  @media screen and (max-width: 1432px) {
+    min-width: 1024px;
+  }
+  .expertisepopupbox-technologies {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    .Digitalization-development {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      @media screen and (max-width: 1432px) {
+        gap: 1rem;
+      }
+      h2 {
+        font-size: 22px;
+        &:hover {
+          color: rgba(0, 30, 195, 1);
+        }
+      }
+
+      .subtechA {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        h3 {
+          color: var(--text-color);
+        }
+        p {
+          color: var(--body-text);
+        }
+        .icon {
+          width: 25px;
+        }
+        .react-icon {
+          color: rgba(50, 79, 241, 1);
+          font-size: 30px;
+        }
+        &:hover {
+          h3 {
+            color: rgba(0, 30, 195, 1);
+          }
+          .icon {
+            fill: rgba(0, 30, 195, 1);
+          }
+          .react-icon {
+            fill: rgba(0, 30, 195, 1);
+          }
+        }
+      }
+    }
+  }
+}

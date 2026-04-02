@@ -1,0 +1,47 @@
+@import '/styles/config';
+.processofdesign-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  img {
+    width: 48%;
+  }
+  .processofdesign-text-wrapper {
+    max-width: 500px;
+    h3 {
+      color: #06f;
+    }
+    h2 {
+      margin: 10px 0px 20px 0px;
+    }
+    p {
+      margin-bottom: 10px;
+      &:last-child {
+        margin-bottom: 0px;
+      }
+    }
+  }
+}
+@include on(tablet) {
+  .processofdesign-wrapper {
+    align-items: flex-start;
+    flex-direction: column-reverse !important;
+    margin: 0px;
+    img {
+      width: 100%;
+    }
+    .processofdesign-text-wrapper {
+      max-width: unset;
+      margin-bottom: 20px;
+      h3 {
+        color: #06f;
+      }
+      h2 {
+        margin: 10px 0px 10px 0px;
+        @include on(mobile) {
+          margin: 0px 0px 10px 0px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+@import '/styles/config';
+.lifecyclecontent-wrapper {
+  .left-side-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    .left-side-text-wrapper {
+      display: flex;
+      gap: 10px;
+      cursor: pointer;
+      &.active {
+        color: var(--color-purple-primary);
+      }
+    }
+  }
+}
+.lifecyclecontent-tabletview-wrapper {
+  display: none;
+}
+@include on(tablet) {
+  .lifecyclecontent-wrapper {
+    display: none;
+    .left-side-content {
+      .left-side-text-wrapper {
+        margin-bottom: 30px;
+
+        .selected-content {
+          display: block;
+        }
+      }
+    }
+  }
+  .lifecyclecontent-tabletview-wrapper {
+    display: block;
+    width: 100%;
+
+    .left-side-content {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      width: 77.86%;
+
+      &:not(:last-of-type) {
+        margin-bottom: 30px;
+      }
+
+      .left-side-text-wrapper {
+        display: flex;
+        gap: 10px;
+        cursor: pointer;
+
+        &.active {
+          color: var(--color-purple-primary);
+        }
+      }
+      .content-details {
+        padding: 0 20px;
+        .header-wrapper {
+          display: flex;
+          flex-direction: column;
+          margin: auto;
+
+          & > .content_para {
+            margin-bottom: 40px;
+          }
+
+          h2.sub_part_header {
+            margin-bottom: 20px;
+          }
+
+          .list-wrapper {
+            gap: 1rem;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+
+            .content_para {
+              text-wrap: nowrap;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .lifecyclecontent-tabletview-wrapper {
+    .left-side-content {
+      gap: 20px;
+      width: 85.5%;
+
+      &:not(:last-of-type) {
+        margin-bottom: 20px;
+      }
+
+      .content-details {
+        padding: 0 10px;
+
+        .header-wrapper {
+
+          & > .content_para {
+            margin-bottom: 20px;
+          }
+
+          .list-wrapper {
+            gap: 10px;
+            grid-template-columns: 1fr;
+          }
+        }
+      }
+    }
+  }
+}

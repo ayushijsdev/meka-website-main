@@ -1,0 +1,68 @@
+.businessTechContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 30px;
+  column-gap: 11.75rem;
+  .business-tech-content {
+    display: grid;
+    grid-template-columns: 0fr 1fr;
+    align-items: baseline;
+    gap: 2rem;
+    p {
+      font-weight: 400;
+      color: var(--black-txt-color);
+      margin-bottom: 40px;
+      width: 87%;
+    }
+  }
+  .disc-header {
+    display: grid;
+    grid-template-columns: 0fr 1fr;
+    align-items: baseline;
+    gap: 1rem;
+    .disc {
+      border-radius: 7px;
+      background: #0061f2;
+      width: 14px;
+      height: 14px;
+    }
+    li {
+      font-weight: 600;
+      color: var(--black-txt-color);
+      list-style: none;
+    }
+  }
+
+  // div {
+  //   max-width: 444px;
+  // }
+}
+@media screen and (max-width: 992px) {
+  .businessTechContainer {
+    column-gap: 20px;
+    .business-tech-content {
+      gap: 1.2rem !important;
+    }
+    .disc-header {
+      gap: 0.5rem !important;
+      .disc {
+        width: 10px;
+        height: 10px;
+      }
+    }
+    // div {
+    //   max-width: unset;
+    // }
+  }
+}
+@media screen and (max-width: 560px) {
+  .businessTechContainer {
+    display: flex;
+    flex-direction: column;
+    .business-tech-content {
+      p {
+        margin-bottom: 10px;
+      }
+    }
+  }
+}

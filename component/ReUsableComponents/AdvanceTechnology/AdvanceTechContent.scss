@@ -1,0 +1,81 @@
+@import '/styles/config';
+.AdvanceIoSAppContainer {
+  background-color: var(--color-footer);
+  padding: 80px 15px;
+  @media screen and (max-width: 992px) {
+    padding: 50px 0px 40px 24px;
+  }
+  @media screen and (max-width: 560px) {
+    padding: 40px 16px;
+  }
+}
+.techContainer {
+  width: 100%;
+  margin: 60px auto 0px auto;
+  background-color: var(--color-footer);
+  @include on(tablet) {
+    margin: 60px 0px 0px 0px;
+  }
+  @include on(mobile) {
+    margin: 20px 0px 0px 0px;
+  }
+  .techWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 900px;
+    margin-left: auto;
+    row-gap: 60px;
+    column-gap: 120px;
+
+    @include on(tablet) {
+      row-gap: 43px;
+      column-gap: 1rem;
+    }
+    @include on(mobile) {
+      gap: 2rem;
+      grid-template-columns: 1fr;
+    }
+    div {
+      ul {
+        font-weight: 600;
+        color: var(--color-white);
+        padding: 0;
+        // margin-bottom: 22px;
+        @include on(tablet) {
+          // margin-bottom: 20px;
+        }
+        @include on(mobile) {
+          // margin-bottom: 10px;
+        }
+      }
+      li {
+        color: var(--color-white);
+        margin-bottom: 10px;
+        &:last-child {
+          margin-bottom: 0px;
+        }
+        @include on(mobile) {
+          margin-bottom: 6px;
+        }
+      }
+      h2 {
+        color: #ffff;
+      }
+      h3 {
+        color: #ffff;
+        @include on(mobile) {
+          max-width: 250px;
+        }
+      }
+    }
+  }
+}
+
+.btn-class {
+  color: #324ff1;
+  border-radius: 24px;
+  padding: 12px;
+  margin-right: 32px;
+  align-self: right;
+}

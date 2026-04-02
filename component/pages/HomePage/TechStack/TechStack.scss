@@ -1,0 +1,118 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+@import '/styles/config';
+.TechStack_Container {
+  background: #f5f6fe;
+
+  @media only screen and (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+
+  @media only screen and (max-width: $extra-medium) {
+    padding: 0px 16px;
+  }
+  .container {
+    max-width: 1266px;
+    margin: auto;
+    padding: 70px 0px;
+    @include on(tablet) {
+      padding: 40px 0px;
+    }
+  }
+  h2 {
+    font-weight: 600;
+    color: var(--text-color);
+  }
+
+  .img {
+    background: #ffffff;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    width: 100px;
+    display: grid;
+    place-items: center;
+    height: 100px;
+    @include on(mobile) {
+      width: 80px;
+      height: 80px;
+      img {
+        width: 50px;
+      }
+    }
+  }
+  h4 {
+    margin: 30px 0 40px;
+    max-width: 680px;
+    color: var(--text-color);
+  }
+  p {
+    max-width: 680px;
+    color: var(--text-color);
+    margin: 30px 0px 60px;
+    @include on(tablet) {
+      margin: 40px 0px;
+    }
+    @include on(mobile) {
+      margin: 20px 0px;
+    }
+  }
+
+  .TechLaung-row-1 {
+    display: flex;
+    gap: 30px;
+    // flex-wrap: wrap;
+    .icon {
+      display: flex;
+      gap: 30px;
+    }
+    p {
+      margin: 10px 0px 20px !important;
+    }
+  }
+  .TechStackWrapper {
+    width: 100%;
+    display: flex;
+    gap: 100px;
+    .Mobtech {
+      display: flex;
+
+      justify-content: space-between;
+    }
+    .leftMobTech {
+      .crossTech {
+        display: flex;
+        flex-direction: column;
+        .crossIcons {
+          display: flex;
+          gap: 20px;
+        }
+      }
+      .androidTech {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    h3 {
+      font-weight: 600;
+      color: var(--text-color);
+    }
+    .TechStackContent {
+      display: flex;
+
+      justify-content: space-between;
+    }
+    @include on(tablet) {
+      display: none;
+    }
+  }
+  .tableticon {
+    display: none;
+    @include on(tablet) {
+      display: block;
+    }
+  }
+}

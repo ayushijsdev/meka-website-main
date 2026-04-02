@@ -1,0 +1,45 @@
+.mobile-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #ecb4b5 0%,
+      #eacad9 24.83%,
+      #ecccf4 52.96%,
+      #d4d1f2 76.92%,
+      #a4d2f1 100%
+    );
+}
+
+@media screen and (max-width: 768px) {
+  .TechItems {
+    gap: 20px !important;
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 475px) {
+  .TechItems {
+    // gap: unset !important;
+    overflow: hidden;
+  }
+}
+.webpage-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+  .pages-name h4 {
+    max-width: 200px !important;
+  }
+}
+@media screen and (max-width: 992px) {
+  .webpage-container {
+    gap: 80px;
+  }
+}
+@media screen and (max-width: 560px) {
+  .webpage-container {
+    gap: 40px;
+  }
+  .featuredev {
+    display: none !important;
+  }
+}

@@ -1,0 +1,51 @@
+@import '/styles/config';
+.serviceofpages-wrapper {
+  max-width: 1266px;
+  margin: auto;
+
+  .serviceofpages-text-wrapper {
+    max-width: 620px;
+    margin-top: 80px;
+    @include on(tablet) {
+      margin-top: 60px;
+    }
+    @include on(mobile) {
+      margin-top: 40px;
+    }
+    h3 {
+      color: var(--color-txt-light);
+      font-weight: 400;
+    }
+    .pages-name {
+      display: flex;
+      gap: 50px;
+
+      @include on(mobile) {
+        gap: 21px;
+      }
+      h4 {
+        color: var(--text-colo);
+        max-width: 149px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 1280px) {
+  .serviceofpages-wrapper {
+    padding: 0px 24px;
+  }
+}
+@media screen and (max-width: 560px) {
+  .serviceofpages-wrapper {
+    padding: 0px 16px !important;
+    .serviceofpages-text-wrapper {
+      width: auto;
+      .pages-name {
+        margin-top: 10px;
+        h4 {
+          max-width: 106px;
+        }
+      }
+    }
+  }
+}

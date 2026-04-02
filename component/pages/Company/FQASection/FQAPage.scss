@@ -1,0 +1,26 @@
+@import '/styles/config';
+.fqapage-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      97deg,
+      #b58dbc 3.36%,
+      #a595bb 26.53%,
+      #959eba 52.77%,
+      #89aabe 75.13%,
+      #79bec5 96.66%
+    );
+}
+.fqa-herosecWrapper {
+  margin: 0px auto 0px !important;
+}
+.fqa-herocontent {
+  margin-top: 5rem !important;
+  @include on(tablet) {
+    margin-top: 50px !important;
+    max-width: 509px !important;
+  }
+  @include on(mobile) {
+    margin-top: 40px !important;
+    max-width: 328px !important;
+  }
+}

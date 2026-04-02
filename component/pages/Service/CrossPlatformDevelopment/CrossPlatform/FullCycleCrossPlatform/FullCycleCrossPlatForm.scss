@@ -1,0 +1,49 @@
+@import '/styles/config';
+.fullcycle-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .fullycycle-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+    h1 {
+      color: var(--black-txt-color);
+    }
+    p {
+      color: var(--black-txt-color);
+    }
+  }
+  .crossplatformapp-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 56px;
+  }
+}
+
+@include on(tablet) {
+  .fullcycle-wrapper {
+    margin: 0px;
+    .crossplatformapp-container {
+      flex-direction: column;
+      gap: 53px;
+      margin-top: 40px;
+    }
+  }
+}
+@include on(mobile) {
+  .fullcycle-wrapper {
+    padding: 0px 16px;
+    .crossplatformapp-container {
+      margin-top: 20px;
+      gap: 20px;
+    }
+    .fullycycle-text-wrapper {
+      max-width: 328px;
+      gap: 10px;
+    }
+  }
+}

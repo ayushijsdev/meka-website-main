@@ -1,0 +1,74 @@
+@import '/styles/config';
+.hireReact-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #bed6f1 0%,
+      #d9e2f2 24.83%,
+      #e9e9f0 52.96%,
+      #e9e9f0 76.92%,
+      #ededf4 100%
+    );
+}
+.herocontent {
+  margin-top: 40px;
+  align-self: center;
+  @include on(mobile) {
+    margin-top: 30px;
+  }
+}
+.hirereact-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+  margin-top: 80px;
+}
+@include on(tablet) {
+  .hirereact-container {
+    gap: 80px;
+    margin-top: 60px;
+  }
+}
+@include on(mobile) {
+  .hirereact-container {
+    gap: 40px;
+    margin-top: 40px;
+  }
+}
+
+.img-size-herosec {
+  width: 39% !important;
+  @media screen and (max-width: 1024px) {
+    display: none;
+  }
+}
+.hero-sec-wrapper-con {
+  margin: 0px auto 0px !important;
+}
+
+.h1e {
+  @media screen and (max-width: 1286px) {
+    font-size: 4.5vw !important;
+    line-height: 60px !important;
+  }
+  @media screen and (max-width: 1024px) {
+    font-size: 4.9vw !important;
+    width: 70% !important;
+  }
+  @include on(tablet) {
+    font-size: 5.2vw !important;
+  }
+  @include on(xtablet) {
+    font-size: 5.5vw !important;
+    line-height: 50px !important;
+  }
+  @include on(mobile) {
+    font-size: 7vw !important;
+    line-height: 45px !important;
+    width: auto !important;
+  }
+  @include on(xmobile) {
+    font-size: 8vw !important;
+    line-height: 40px !important;
+  }
+}

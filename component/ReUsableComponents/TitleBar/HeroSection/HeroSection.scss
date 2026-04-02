@@ -1,0 +1,177 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+@import url(/assets/style/fonts.scss);
+@import '/styles/config';
+.HeroSectionContainer {
+  margin: 80px auto 0px;
+  width: 86.59%;
+  @include on(laptop) {
+    width: 93.75%;
+  }
+  @include on(mobile) {
+    width: 91.11%;
+  }
+  .HeroSectionWrapper {
+    display: flex;
+    justify-content: space-between;
+    @include on(tablet) {
+      align-items: flex-end;
+    }
+    img {
+      width: 29%;
+      @media screen and (max-width: 1024px) {
+        width: 33%;
+      }
+      @include on(tablet) {
+        width: 33%;
+      }
+      @include on(xtablet) {
+        display: none;
+      }
+    }
+
+    .HeroContent {
+      display: contents;
+      flex-direction: column;
+      justify-content: center;
+      .herosec-detail-wrapper {
+        max-width: 900px;
+        @include on(tablet) {
+          max-width: 700px;
+          // margin: auto;
+        }
+        @include on(mobile) {
+          max-width: 400px;
+        }
+      }
+      .BreadCrumsSection {
+        display: flex;
+        gap: 5px;
+        align-items: center;
+        margin-bottom: 20px;
+
+        h4 {
+          margin: 0;
+        }
+
+        @media screen and (max-width: $extra-small) {
+          // .breadcometwo {
+          //   display: none;
+          // }
+          .from {
+            // display: none;
+          }
+        }
+      }
+
+      h1 {
+        // font-size: 60px;
+        margin-bottom: 20px;
+        font-family: frankin;
+        @include on(mobile) {
+          margin-bottom: 10px;
+        }
+      }
+      p {
+        margin-bottom: 50px;
+        max-width: 667px;
+        @include on(mobile) {
+          margin-bottom: 20px;
+        }
+      }
+      .location-icons {
+        display: flex;
+        gap: 50px;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+        .icon {
+          display: flex;
+          align-items: center;
+          .i {
+            color: var(--color-purple-primary);
+            font-size: 24px;
+          }
+        }
+      }
+      & > div:nth-child(5) {
+        margin-bottom: 20px;
+      }
+      .li-content-herosec {
+        margin-bottom: 30px;
+        @include on(mobile) {
+          margin-bottom: 20px;
+        }
+        .info-content {
+          display: flex;
+          gap: 20px;
+          align-items: center;
+          margin-bottom: 10px;
+
+          i {
+            font-size: 18px;
+          }
+        }
+      }
+    }
+  }
+  .about-company-content {
+    display: flex;
+    column-gap: 5.93rem;
+    flex-wrap: wrap;
+    @include on(tablet) {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 340px;
+      margin: auto;
+      column-gap: 80px;
+      row-gap: 40px;
+    }
+    @include on(mobile) {
+      column-gap: 60px;
+      row-gap: 20px;
+    }
+    .about-company-content-wrapper {
+      max-width: 195px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      @include on(tablet) {
+        width: 100%;
+        text-align: center;
+      }
+      @include on(xtablet) {
+        width: 93%;
+        text-align: center;
+      }
+
+      h3 {
+        color: var(--color-purple-primary);
+      }
+      h4 {
+        max-width: 145px;
+      }
+    }
+  }
+}
+@media screen and (max-width: $large) {
+  .HeroSectionContainer {
+    width: 93.75%;
+    margin: auto;
+    margin-top: 50px;
+  }
+}
+@media screen and (max-width: $extra-medium) {
+  .HeroSectionContainer {
+    width: 91.11%;
+    margin: auto;
+    margin-top: 30px;
+  }
+}
+.contact-us-btn {
+  @media screen and (max-width: 1150px) {
+    margin-bottom: 33px;
+  }
+}

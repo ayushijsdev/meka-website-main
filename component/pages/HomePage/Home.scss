@@ -1,0 +1,135 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+$extra-large: 1200px;
+@import '/styles/config';
+.HomePage {
+  .home-header {
+    background: url(/images/granuals.png),
+      linear-gradient(
+        97deg,
+        #bff 3.36%,
+        #e2ffff 26.53%,
+        #dbd6ff 52.77%,
+        #d2cbff 75.13%,
+        #bbb2ff 96.66%
+      );
+    padding: 50px 0px 0px 0px !important;
+    @include on(mobile) {
+      padding: 10px 0px 0px 0px !important;
+    }
+  }
+  .h1e {
+    @media screen and (max-width: 1280px) {
+      font-size: 4.5vw;
+      line-height: 73px;
+    }
+    @media screen and (max-width: 1024px) {
+      font-size: 4.9vw;
+    }
+    @include on(tablet) {
+      font-size: 5.2vw;
+    }
+    @include on(xtablet) {
+      font-size: 5.5vw;
+      line-height: 60px;
+    }
+    @include on(mobile) {
+      font-size: 7vw;
+      line-height: 45px;
+    }
+    @include on(xmobile) {
+      font-size: 8vw;
+      line-height: 40px;
+    }
+  }
+  .herocontent {
+    width: 66%;
+    padding-bottom: 43px;
+    @include on(tablet) {
+      width: 68%;
+      margin-bottom: 50px;
+    }
+    @include on(mobile) {
+      width: auto;
+      margin-bottom: 1px;
+    }
+  }
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    gap: 140px;
+    margin-top: 80px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .HomePage {
+    .home-container {
+      gap: 80px;
+    }
+  }
+}
+@media screen and (max-width: 560px) {
+  .HomePage {
+    .home-container {
+      gap: 40px;
+      margin-top: 40px;
+    }
+  }
+}
+.coreindustry {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  grid-gap: 30px !important;
+  gap: 30px !important;
+  cursor: pointer;
+
+  @include on(tablet) {
+    grid-template-columns: 1fr !important;
+  }
+  @include on(mobile) {
+    gap: 10px !important;
+  }
+}
+.caseindustry {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  grid-gap: 30px !important;
+  gap: 30px !important;
+  cursor: pointer;
+
+  @include on(tablet) {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  @media screen and (max-width: 644px) {
+    grid-template-columns: auto !important;
+  }
+  @include on(mobile) {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+}
+.liclass {
+  @include on(tablet) {
+    list-style: none;
+    margin-left: -1rem;
+  }
+  @include on(mobile) {
+    display: none;
+  }
+}
+@include on(mobile) {
+  .arrowsec {
+    display: none !important;
+  }
+}
+@include on(mobile) {
+  .devsection-class {
+    padding: 20px !important;
+  }
+  .featuredev {
+    display: none !important;
+  }
+}

@@ -1,0 +1,33 @@
+@import '/styles/config';
+
+.doing-math-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  .doing-math-text-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 80px;
+    p {
+      max-width: 397px;
+    }
+  }
+}
+
+@include on(tablet) {
+  .doing-math-wrapper {
+    padding: 0px 24px;
+    .doing-math-text-wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+}
+
+@include on(mobile) {
+  .doing-math-wrapper {
+    padding: 0px 16px;
+    .doing-math-text-wrapper {
+      margin-bottom: 20px;
+    }
+  }
+}

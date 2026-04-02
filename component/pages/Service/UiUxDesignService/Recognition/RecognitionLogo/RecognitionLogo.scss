@@ -1,0 +1,11 @@
+.recognitionlogo-wrapper {
+  .logo-detail {
+    text-align: center;
+    opacity: 0;
+  }
+  &:hover {
+    .logo-detail {
+      opacity: 1;
+    }
+  }
+}

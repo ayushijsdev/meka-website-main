@@ -1,0 +1,50 @@
+@import '/styles/config';
+.experinence-flutter-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  .experience-flutter-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    h2 {
+      max-width: 496px;
+    }
+    p {
+      max-width: 386px;
+    }
+  }
+
+  .experience-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    .line {
+      width: 100%;
+      height: 8px;
+      background: #f8f8fb;
+    }
+  }
+}
+
+@include on(tablet) {
+  .experinence-flutter-wrapper {
+    padding: 0px 24px;
+    margin: 0px;
+    .experience-flutter-text-wrapper {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+  }
+}
+@include on(mobile) {
+  .experinence-flutter-wrapper {
+    padding: 0px 16px;
+    .experience-flutter-text-wrapper {
+      margin-bottom: 20px;
+      gap: 10px;
+    }
+  }
+}

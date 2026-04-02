@@ -1,0 +1,75 @@
+@import '/styles/config';
+
+.hirenodejs-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #adcaaa 0%,
+      #c7d6c9 24.83%,
+      #edeef3 52.96%,
+      #e4e4ea 76.92%,
+      #ebebf2 100%
+    );
+}
+.herocontent {
+  margin-top: 80px;
+  align-self: center;
+  @include on(tablet) {
+    margin-top: 40px;
+  }
+  @include on(mobile) {
+    margin-top: 30px;
+  }
+}
+.hirenodejs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+  margin-top: 80px;
+}
+@include on(tablet) {
+  .hirenodejs-container {
+    gap: 80px;
+    margin-top: 60px;
+  }
+}
+@include on(mobile) {
+  .hirenodejs-container {
+    gap: 40px;
+    margin-top: 40px;
+  }
+}
+.img-size-herosec {
+  width: 36% !important;
+  @media screen and (max-width: 1024px) {
+    display: none;
+  }
+}
+.hero-sec-wrapper-con {
+  margin: 0px auto 0px !important;
+}
+
+.h1e {
+  @media screen and (max-width: 1286px) {
+    font-size: 4.5vw !important;
+    line-height: 60px !important;
+  }
+  @media screen and (max-width: 1024px) {
+    font-size: 4.9vw !important;
+  }
+  @include on(tablet) {
+    font-size: 5.2vw !important;
+  }
+  @include on(xtablet) {
+    font-size: 5.5vw !important;
+    line-height: 50px !important;
+  }
+  @include on(mobile) {
+    font-size: 7vw !important;
+    line-height: 45px !important;
+  }
+  @include on(xmobile) {
+    font-size: 8vw !important;
+    line-height: 40px !important;
+  }
+}

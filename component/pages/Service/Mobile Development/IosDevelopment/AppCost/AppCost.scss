@@ -1,0 +1,70 @@
+$extra-small: 360px;
+$small: 425px;
+$extra-medium: 580px;
+$medium: 768px;
+$large: 992px;
+$extra-large: 1200px;
+@import '/styles/config';
+.AppCostContainer {
+  background-size: cover;
+  background-image: url('./../../../../../../public/images/Appcost.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+
+  @include on(tablet) {
+    background-image: url('./../../../../../../public/images/tabletAppcost.png');
+  }
+  @include on(mobile) {
+    background-image: url('./../../../../../../public/images/appcostmobileview.png');
+  }
+
+  .appcost-container {
+    max-width: 1266px;
+    margin: auto;
+    padding: 116px 0px;
+    display: flex;
+    justify-content: space-between;
+    @media only screen and (max-width: 1280px) {
+      padding: 116px 24px;
+      margin: 0px;
+    }
+    @include on(tablet) {
+      flex-direction: column;
+      gap: 24px;
+      padding: 48px 24px;
+    }
+    @include on(mobile) {
+      gap: 10px;
+      padding: 40px 16px;
+    }
+    h2 {
+      color: white;
+      max-width: 363px;
+      @include on(mobile) {
+        margin-bottom: 14px;
+      }
+    }
+
+    .appCostInfo {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      @include on(tablet) {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      @include on(mobile) {
+        gap: 20px;
+      }
+
+      p {
+        margin: 0;
+        color: var(--color-white);
+        max-width: 407px;
+        @include on(tablet) {
+          max-width: 522px;
+        }
+      }
+    }
+  }
+}

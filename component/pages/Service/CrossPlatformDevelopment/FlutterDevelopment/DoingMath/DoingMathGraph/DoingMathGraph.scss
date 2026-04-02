@@ -1,0 +1,68 @@
+@import '/styles/config';
+.doingmath-graph-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  border-radius: 50px;
+  background: var(--color-hover-light);
+  padding: 80px 0px;
+  margin-top: -40px;
+  .dpoingmath-graph {
+    margin-left: 6.75rem;
+    .links-con {
+      overflow: scroll;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      .graph-links {
+        display: flex;
+        gap: 50px;
+        min-width: 720px;
+
+        button {
+          border-radius: 24px;
+          background: transparent;
+          display: flex;
+          padding: 10px 20px;
+          align-items: flex-start;
+          gap: 10px;
+          border: none;
+          &:hover {
+            background: var(--color-purple-primary);
+            color: var(--color-white);
+          }
+        }
+        .active {
+          background: var(--color-purple-primary);
+          color: var(--color-white);
+        }
+      }
+    }
+  }
+}
+
+@include on(tablet) {
+  .doingmath-graph-wrapper {
+    width: 100%;
+    margin: 0px;
+    border-radius: 0px;
+    padding: 40px 0px;
+    .dpoingmath-graph {
+      margin-left: 0px;
+      padding: 0px 24px;
+      margin: auto;
+      .links-con {
+        overflow: auto;
+        .graph-links {
+          gap: 20px;
+          button {
+            padding: 8px 14px;
+          }
+        }
+      }
+    }
+  }
+}
+@include on(mobile) {
+}

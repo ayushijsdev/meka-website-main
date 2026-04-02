@@ -1,0 +1,47 @@
+@import '/styles/config';
+.rightside-content-wrapper {
+  border-radius: 40px 0px 0px 40px;
+  background: #f1f1f1;
+  padding: 60px 0px;
+  width: 66%;
+  display: grid;
+  place-items: center;
+
+  .header-wrapper {
+    .list-wrapper {
+      .content_para {
+        font-weight: 400;
+
+      }
+    }
+  }
+
+  @media screen and (max-width: 1280px) {
+    width: 57.5%;
+  }
+
+  .rightside-content-text-wrapper {
+    .header-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 0px 100px;
+
+      @media screen and (max-width: 1280px) {
+        padding: 0 40px;
+      }
+
+      .list-wrapper {
+        gap: 1rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+    }
+  }
+}
+
+@include on(tablet) {
+  .rightside-content-wrapper {
+    display: none;
+  }
+}

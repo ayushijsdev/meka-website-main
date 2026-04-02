@@ -1,0 +1,63 @@
+.visitSection {
+  padding: 60px 0 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.visitContainer {
+  width: 1200px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.visitLeft h2 {
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.visitLeft p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: #000;
+  max-width: 700px;
+}
+
+.visitRight {
+  max-width: 400px;
+}
+
+.locationBlock img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.locationBlock h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.locationBlock p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.phoneBlock h4 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.phoneBlock p {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 70px;
+  margin-top: 10px;
+}

@@ -1,0 +1,59 @@
+@import '/styles/config';
+.phase-deliverables-wrapper {
+  max-width: 1597px;
+  margin-left: calc((100vw - 1320px) / 2);
+
+  .deliverables-header-wrapper {
+    h1 {
+      margin-bottom: 20px;
+    }
+    .btn-container {
+      margin: 40px 0px;
+      button {
+        padding: 10px 20px;
+        border-radius: 24px;
+        border: none;
+        background-color: #ffff;
+        &.active {
+          background: #324ff1;
+          color: #ffff;
+        }
+        @include on(mobile) {
+          padding: 10px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1320px) {
+  .phase-deliverables-wrapper {
+    margin-left: 0;
+  }
+
+  .deliverables-header-wrapper {
+    padding-left: 24px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .phase-deliverables-wrapper {
+    width: 100%;
+    margin: auto;
+    padding: 0px;
+
+    .deliverables-header-wrapper {
+      max-width: 728px;
+      margin: auto;
+      @include on(mobile) {
+        max-width: 91.11%;
+      }
+    }
+  }
+}
+
+@include on('mobile') {
+  .deliverables-header-wrapper {
+    padding-left: 0;
+  }
+}

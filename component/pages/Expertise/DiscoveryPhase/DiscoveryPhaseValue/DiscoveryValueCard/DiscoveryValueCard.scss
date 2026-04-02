@@ -1,0 +1,49 @@
+@import '/styles/config';
+.discovery-card-wrapper {
+  border-radius: 40px;
+  background: #05c;
+  width: 31.67%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.1s ease-out;
+
+  .card-text {
+    h1 {
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #ffffff;
+    }
+  }
+  button {
+    border-radius: 24px;
+    background: #324ff1;
+    display: flex;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    width: fit-content;
+  }
+  &:hover {
+    background: #039;
+    border-radius: 30px;
+  }
+}
+@include on(tablet) {
+  .discovery-card-wrapper {
+    width: auto;
+    gap: 20px;
+  }
+}
+@include on(mobile) {
+  .discovery-card-wrapper {
+    padding: 20px;
+    border-radius: 20px;
+    &:hover {
+      border-radius: 10px;
+    }
+  }
+}

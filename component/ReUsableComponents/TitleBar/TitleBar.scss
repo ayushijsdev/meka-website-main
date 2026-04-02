@@ -1,0 +1,61 @@
+@import '/styles/config';
+.TitleBarContainer {
+  // width: 76.14%;
+  max-width: 1462px;
+  margin: auto;
+  margin-top: 20px;
+  border-radius: 60px;
+  padding: 60px 0px 60px 0px;
+}
+@media screen and (max-width: 1440px) {
+  .TitleBarContainer {
+    border-radius: 0px;
+    margin-top: 0px;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .TitleBarContainer {
+    width: 100%;
+    border-radius: 0px;
+    margin-top: 0px;
+  }
+}
+@include on(tablet) {
+  .TitleBarContainer {
+    padding: 20px 0px 50px 0px;
+  }
+}
+@include on(xtablet) {
+  .TitleBarContainer {
+    width: 100%;
+    border-radius: 0px;
+    margin-top: 0px;
+  }
+}
+@include on(mobile) {
+  .TitleBarContainer {
+    padding: 10px 0px 30px 0px;
+  }
+}
+@media screen and (max-width: 360px) {
+  .TitleBarContainer {
+    width: 100%;
+    border-radius: 0px;
+    margin-top: 0px;
+    padding: 10px 0px 30px 0px;
+  }
+}
+
+.TitleBarContainer .navbarContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.TitleBarContainer .navbarLogoSide {
+  margin-left: -50px;
+}
+
+.TitleBarContainer .navbarContentDetails {
+  margin-right: -50px;
+}

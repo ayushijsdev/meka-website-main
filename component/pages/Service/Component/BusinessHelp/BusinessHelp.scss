@@ -1,0 +1,38 @@
+.HelpContainer {
+  margin: auto;
+  max-width: 1266px;
+
+  .helpWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    p {
+      max-width: 547px;
+      font-weight: 400;
+      color: var(--black-txt-color);
+    }
+  }
+  h2 {
+    max-width: 412px;
+    font-weight: 600;
+    color: var(--black-txt-color);
+  }
+}
+@media screen and (max-width: 1280px) {
+  .HelpContainer {
+    padding: 0 24px;
+    margin: 0px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .HelpContainer {
+    .helpWrapper {
+      flex-direction: column;
+    }
+  }
+}
+@media screen and (max-width: 560px) {
+  .HelpContainer {
+    padding: 0 16px;
+  }
+}

@@ -1,0 +1,124 @@
+@import '/styles/config';
+
+.weoffer-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .weboffer-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+
+    h1.sub_header_font {
+      width: 550px;
+      @media screen and (max-width: 1280px) {
+        margin-right: auto;
+        width: 470px;
+      }
+
+      @include on('tablet') {
+        width: 550px;
+      }
+
+      @include on('mobile') {
+        width: 297px;
+      }
+    }
+
+    p.content_para {
+      width: 550px;
+      @media screen and (max-width: 1280px) {
+        margin-right: auto;
+        width: 45vw;
+      }
+
+      @include on('tablet') {
+        width: 85%;
+      }
+
+      @include on('mobile') {
+        width: 100%;
+      }
+    }
+  }
+
+  .weoffer-info {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    .title-info {
+      max-width: 613px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .title-icon {
+        display: flex;
+        gap: 10px;
+        img {
+          width: 40px;
+        }
+      }
+    }
+    .tech-name {
+      width: 353px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+  .line {
+    height: 8px;
+    background: #f8f8fb;
+  }
+}
+@include on(tablet) {
+  .weoffer-wrapper {
+    .weboffer-text-wrapper {
+      flex-direction: column;
+      gap: 20px;
+    }
+    .weoffer-info {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+
+      .title-info {
+        gap: 10px;
+      }
+
+      .line {
+        height: 8px;
+        background: #f8f8fb;
+      }
+    }
+  }
+}
+@include on(mobile) {
+  .weoffer-wrapper {
+    padding: 0px 16px;
+    gap: 20px;
+    .weboffer-text-wrapper {
+      // flex-direction: column;
+      // align-items: flex-start;
+      gap: 10px;
+      h1 {
+        width: auto;
+      }
+      p {
+        width: auto;
+      }
+    }
+    .weoffer-info {
+      width: auto;
+      .tech-name {
+        gap: 6px;
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+@import '/styles/config';
+.Uiuxdeginprocess-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  @include on(tablet) {
+    gap: 40px;
+  }
+}
+
+@include on(mobile) {
+  .Uiuxdeginprocess-wrapper {
+    padding: 0px 16px;
+    gap: 20px;
+  }
+}

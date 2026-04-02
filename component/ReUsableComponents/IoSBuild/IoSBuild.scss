@@ -1,0 +1,47 @@
+@import '/styles/config';
+.IoSBuildContainer {
+  background: var(--mekansim, #324ff1);
+  .IoSBuildWrapper {
+    max-width: 1266px;
+    margin: 0 auto;
+    display: flex;
+    gap: 12.75rem;
+    align-items: center;
+    padding: 48px 0px 0px 0px;
+    @media (max-width: 1280px) {
+      margin: 0px;
+      padding: 40px 24px 40px 24px;
+    }
+    @include on(tablet) {
+      display: block;
+    }
+
+    .IoSBuildContent {
+      h3 {
+        font-weight: 600;
+        color: var(--color-white);
+        margin-bottom: 20px;
+        max-width: 529px;
+        @include on(mobile) {
+          max-width: 222px;
+        }
+      }
+      p {
+        margin: 0;
+        color: var(--color-white);
+        max-width: 611px;
+        @include on(mobile) {
+          max-width: 328px;
+        }
+      }
+    }
+    .IoSBuildImage {
+      img {
+        width: 100%;
+        @include on(tablet) {
+          display: none;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+@import '/styles/config';
+.HRM-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #f2d1d4 0%,
+      #ecd1d4 24.83%,
+      #f3e6e9 52.96%,
+      #dadfec 76.92%,
+      #c2cde6 100%
+    );
+}
+.HRM-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@include on(tablet) {
+  .HRM-container {
+    gap: 0px;
+  }
+}
+@include on(mobile) {
+  .HRM-container {
+    gap: 0px;
+  }
+}
+.coreindustry {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  grid-gap: 30px !important;
+  gap: 30px !important;
+  cursor: pointer;
+
+  @include on(tablet) {
+    grid-template-columns: 1fr !important;
+  }
+  @include on(mobile) {
+    gap: 10px !important;
+  }
+}
+.caseindustry {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  grid-gap: 30px !important;
+  gap: 30px !important;
+  cursor: pointer;
+
+  @include on(tablet) {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  @media screen and (max-width: 644px) {
+    grid-template-columns: auto !important;
+  }
+  @include on(mobile) {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+}
+.hrm-reliable-content {
+  background-color: black;
+  position: relative;
+  z-index: 1;
+  padding: 80px 0px;
+  @include on(tablet) {
+    padding: 40px 0px;
+  }
+  @include on(mobile) {
+    padding: 20px 0px;
+  }
+}
+.hrm-text-color {
+  color: white;
+}
+.liclass {
+  @include on(tablet) {
+    list-style: none;
+    margin-left: -1rem;
+  }
+  @include on(mobile) {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .detailtext {
+    font-size: 12px !important;
+  }
+}

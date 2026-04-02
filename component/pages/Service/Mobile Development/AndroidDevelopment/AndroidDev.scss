@@ -1,0 +1,38 @@
+.android-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      131deg,
+      #efefee 0%,
+      #e6ece4 24.83%,
+      #d8ecd8 52.96%,
+      #cbebcd 76.92%,
+      #bfe8c3 100%
+    );
+}
+.android-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+.appcost-extra {
+  margin-bottom: -141px;
+}
+@media screen and (max-width: 992px) {
+  .android-container {
+    gap: 80px;
+  }
+  .appcost-extra {
+    margin-bottom: -80px;
+  }
+}
+@media screen and (max-width: 560px) {
+  .android-container {
+    gap: 40px;
+  }
+  .appcost-extra {
+    margin-bottom: -42px;
+  }
+  .featuredev {
+    display: none !important;
+  }
+}

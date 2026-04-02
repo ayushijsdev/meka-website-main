@@ -1,0 +1,46 @@
+@import '/styles/config';
+.reducedcost-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+
+  .reducecost-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    h1 {
+      max-width: 574px;
+    }
+    p {
+      max-width: 445px;
+    }
+  }
+}
+
+@include on(tablet) {
+  .reducedcost-wrapper {
+    margin: 0px;
+    padding: 0px 24px;
+    .reducecost-text-wrapper {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+
+      p {
+        max-width: 531px;
+      }
+    }
+  }
+}
+
+@include on(mobile) {
+  .reducedcost-wrapper {
+    padding: 0px 16px;
+    .reducecost-text-wrapper {
+      gap: 10px;
+      width: auto;
+    }
+  }
+}

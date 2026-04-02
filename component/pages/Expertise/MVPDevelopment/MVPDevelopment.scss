@@ -1,0 +1,67 @@
+@import '/styles/config';
+.mvp-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      #efebd2 0%,
+      #f1eed9 24.83%,
+      #efede4 52.96%,
+      #dae9e6 76.92%,
+      #c7e6dd 100%
+    );
+}
+.mvp-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@include on(tablet) {
+  .mvp-container {
+    gap: 80px;
+  }
+}
+@include on(mobile) {
+  .mvp-container {
+    gap: 40px;
+  }
+}
+.coreindustry {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  grid-gap: 30px !important;
+  gap: 30px !important;
+  cursor: pointer;
+
+  @include on(tablet) {
+    grid-template-columns: 1fr !important;
+  }
+  @include on(mobile) {
+    gap: 10px !important;
+  }
+}
+.caseindustry {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  grid-gap: 30px !important;
+  gap: 30px !important;
+  cursor: pointer;
+
+  @include on(tablet) {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  @media screen and (max-width: 644px) {
+    grid-template-columns: auto !important;
+  }
+  @include on(mobile) {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+}
+.liclass {
+  @include on(tablet) {
+    list-style: none;
+    margin-left: -1rem;
+  }
+  @include on(mobile) {
+    display: none;
+  }
+}

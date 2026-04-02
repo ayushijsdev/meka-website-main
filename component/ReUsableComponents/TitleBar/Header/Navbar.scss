@@ -1,0 +1,111 @@
+@import '/styles/config';
+.navbarContainer {
+  width: 86.59%;
+  margin: auto;
+  display: flex;
+  // align-items: center;
+  justify-content: space-between;
+  @include on(laptop) {
+    width: 93.75%;
+  }
+  @include on(mobile) {
+    width: 91.11%;
+  }
+
+  .navbarLogoSide {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    a {
+      width: 65%;
+      @include on(tablet) {
+        width: 65%;
+      }
+      @include on(mobile) {
+        width: 143px;
+      }
+      img {
+        width: 100%;
+      }
+    }
+    p {
+      margin: 0;
+      border-radius: 12px;
+      background: var(--color-btn-bg);
+      padding: 0px 10px;
+      font-weight: 600;
+      color: var(--color-purple-primary);
+    }
+  }
+  .navbarContentDetails {
+    .listItems {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      cursor: pointer;
+      flex-wrap: wrap;
+
+      @include on(xlaptop) {
+        gap: 10px;
+      }
+      @media screen and (max-width: 1024px) {
+        display: none;
+      }
+    }
+    .MenuIcon {
+      display: none;
+      @media screen and (max-width: 1024px) {
+        display: flex;
+        justify-content: flex-end;
+      }
+      @include on(mobile) {
+        width: 24px;
+      }
+    }
+
+    .navContent {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      align-items: center;
+      @include on(xlaptop) {
+        gap: 16px;
+        .tringle-container {
+          p {
+            @include on(xlaptop) {
+              font-size: 16px;
+            }
+          }
+        }
+      }
+
+      .tringle-container {
+        position: relative;
+        .tringle {
+          background: var(--color-white);
+          -webkit-clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+          clip-path: polygon(50% 0%, 0% 84%, 94% 84%);
+          width: 3rem;
+          height: 3rem;
+          position: absolute;
+          top: 2rem;
+          right: 50%;
+          transform: translate(50%, 0%);
+          z-index: 200;
+          @media screen and (max-width: 1440px) {
+            top: 2rem;
+          }
+        }
+
+        p {
+          margin: 0;
+          font-weight: 400;
+          color: var(--text-color);
+          &:hover {
+            color: var(--color-txt-light);
+          }
+        }
+      }
+    }
+  }
+}

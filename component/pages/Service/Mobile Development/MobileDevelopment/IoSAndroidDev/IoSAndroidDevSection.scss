@@ -1,0 +1,91 @@
+@import '/styles/config';
+.IoSAndroidContainer {
+  max-width: 1266px;
+  margin: auto;
+  @media screen and (max-width: 1280px) {
+    padding: 0px 24px;
+    margin: 0px;
+  }
+  @include on(mobile) {
+    padding: 0px 16px;
+  }
+  h2 {
+    max-width: 551px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 20px;
+    @include on(mobile) {
+      max-width: 328px;
+    }
+  }
+  p {
+    max-width: 799px;
+    margin: 0;
+    color: var(--text-color);
+    font-weight: 400;
+    margin-bottom: 40px;
+    @include on(tablet) {
+      max-width: 720px;
+    }
+    @include on(mobile) {
+      max-width: 328px;
+    }
+  }
+  .IoSAndroidWrapper {
+    display: flex;
+    gap: 34px;
+    @include on(xtablet) {
+      flex-direction: column;
+    }
+    @include on(mobile) {
+      gap: 20px;
+    }
+    .IoSAndroidContent {
+      text-align: center;
+      .img-arrow {
+        position: relative;
+        .i {
+          position: absolute;
+          left: 48%;
+          bottom: 25%;
+          color: white;
+          opacity: 0;
+          width: 30px;
+          height: 30px;
+          @include on(xtablet) {
+            width: 24px;
+            height: 24px;
+          }
+          @include on(mobile) {
+            width: 20px;
+            height: 20px;
+          }
+        }
+        img {
+          width: 100%;
+          margin-bottom: 20px;
+          @include on(mobile) {
+            margin-bottom: 10px;
+          }
+        }
+        &:hover {
+          .i {
+            opacity: 1;
+          }
+        }
+      }
+
+      h3 {
+        max-width: 420px;
+        font-weight: 600;
+        color: var(--text-color);
+        margin: 0 auto 10px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+.infowidth {
+  max-width: 800px;
+}

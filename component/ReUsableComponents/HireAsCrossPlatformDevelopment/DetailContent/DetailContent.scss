@@ -1,0 +1,57 @@
+@import '/styles/config';
+.DetailContent-wrapper {
+  display: flex;
+  flex-direction: column;
+  // gap: 1.05vw;
+  width: 65%;
+  @include on(tablet) {
+    width: 100%;
+    gap: 2.17vw;
+  }
+
+  @include on('mobile') {
+    gap: 10px;
+  }
+
+  .detail-contents {
+    padding: 4px 0;
+
+    .icon {
+      font-size: 24px;
+      color: rgba(50, 79, 241, 1);
+      @include on(mobile) {
+        font-size: 20px;
+      }
+    }
+    .detailcontent-text-wrapper {
+      display: grid;
+      grid-template-columns: 0fr 1fr;
+      align-items: center;
+      column-gap: 10px;
+
+      .sub_part_header {
+        line-height: 27px;
+
+        @include on('mobile') {
+          font-size: 12px;
+          line-height: 18px;
+        }
+      }
+
+      h2 {
+        font-weight: 600;
+        color: var(--black-txt-color);
+      }
+      p {
+        font-weight: 400;
+        color: var(--black-txt-color);
+        margin-top: 10px;
+      }
+    }
+    .detailcontent-info-wrapper {
+      display: grid;
+      grid-template-columns: 0fr 1fr;
+      column-gap: 2rem;
+    }
+  }
+}

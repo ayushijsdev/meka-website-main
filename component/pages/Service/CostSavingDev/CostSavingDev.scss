@@ -1,0 +1,27 @@
+@import '/styles/config';
+.cost-saving-header {
+  background: url(/images/granuals.png),
+    linear-gradient(
+      130deg,
+      #e1d7f2 0%,
+      #e9e4f2 24.83%,
+      #dbe5f4 52.96%,
+      #cae6f1 76.92%,
+      #88f8f8 100%
+    );
+}
+.costsaving-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+}
+@include on(tablet) {
+  .costsaving-container {
+    gap: 80px;
+  }
+}
+@include on(mobile) {
+  .costsaving-container {
+    gap: 40px;
+  }
+}

@@ -1,0 +1,58 @@
+@import '/styles/config';
+.discovery-value-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media screen and (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .discovery-value-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+    h1 {
+      max-width: 435px;
+    }
+    p {
+      max-width: 427px;
+    }
+  }
+  .discoverycard-wrapper {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+@include on(tablet) {
+  .discovery-value-wrapper {
+    .discovery-value-text-wrapper {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 40px;
+      gap: 20px;
+      p {
+        max-width: unset;
+      }
+    }
+    .discoverycard-wrapper {
+      flex-direction: column;
+      gap: 20px;
+    }
+    @include on(mobile) {
+      padding: 0px 16px;
+    }
+  }
+}
+@include on(mobile) {
+  .discovery-value-wrapper {
+    .discovery-value-text-wrapper {
+      gap: 10px;
+    }
+    .discoverycard-wrapper {
+      flex-direction: column;
+      gap: 20px;
+    }
+    @include on(mobile) {
+      padding: 0px 16px;
+    }
+  }
+}

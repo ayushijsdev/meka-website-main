@@ -1,0 +1,48 @@
+.blogsec-popupbox-wrapper {
+  min-width: 1024px;
+  left: 50%;
+  width: 80%;
+  transform: translateX(-50%);
+  position: absolute;
+  top: 6.2rem;
+  z-index: 1;
+  background: var(--color-white);
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.2);
+  border-radius: 50px;
+  padding: 30px 20px;
+  max-width: 1266px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+
+  .blogpopupbox-technologies {
+    .subtech {
+      .icon-title {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        h3 {
+          font-size: 22px;
+        }
+        .icon {
+          width: 32px;
+          height: 32px;
+        }
+      }
+      .empty-div-info {
+        display: flex;
+        gap: 54px;
+      }
+      &:hover {
+        .icon-title {
+          h3 {
+            color: rgba(0, 30, 195, 1);
+          }
+          .icon {
+            fill: rgba(0, 30, 195, 1);
+          }
+        }
+      }
+    }
+  }
+}

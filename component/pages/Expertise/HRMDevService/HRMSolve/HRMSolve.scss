@@ -1,0 +1,56 @@
+@import '/styles/config';
+
+.hrm-solve-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  @media screen and (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  .hrm-solve-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+    h2 {
+      max-width: 439px;
+    }
+    p {
+      max-width: 587px;
+    }
+  }
+  .challenges-container {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+}
+@include on(tablet) {
+  .hrm-solve-wrapper {
+    .hrm-solve-text-wrapper {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+      margin-bottom: 40px;
+      p {
+        max-width: unset;
+      }
+      h2 {
+        max-width: unset;
+      }
+    }
+    .challenges-container {
+      gap: 20px;
+    }
+  }
+}
+@include on(mobile) {
+  .hrm-solve-wrapper {
+    padding: 0px 16px;
+    .hrm-solve-text-wrapper {
+      gap: 10px;
+    }
+    .challenges-container {
+      gap: 10px;
+    }
+  }
+}

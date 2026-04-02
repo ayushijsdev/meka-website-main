@@ -1,0 +1,18 @@
+@import '/styles/config';
+.latest-container {
+  display: flex;
+  flex-direction: column;
+  gap: 140px;
+  margin-top: 80px;
+  // padding: 0px 15px;
+}
+@include on(tablet) {
+  .latest-container {
+    gap: 80px;
+  }
+}
+@include on(mobile) {
+  .latest-container {
+    gap: 40px;
+  }
+}

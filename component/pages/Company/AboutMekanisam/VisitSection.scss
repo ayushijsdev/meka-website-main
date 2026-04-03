@@ -6,9 +6,12 @@
 }
 
 .visitContainer {
-  width: 1200px;
   display: flex;
   justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 
 .visitLeft h2 {
@@ -22,6 +25,8 @@
   line-height: 1.5;
   color: #000;
   max-width: 700px;
+  margin: 0 auto;        
+  text-align: center;    
 }
 
 .visitRight {
@@ -60,4 +65,50 @@
   display: flex;
   gap: 70px;
   margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .visitContainer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .visitLeft,
+  .visitRight {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .visitLeft p {
+    margin: 0 auto;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .visitLeft h2 {
+    font-size: 16px;
+  }
+
+  .visitLeft p {
+    font-size: 12px;
+  }
+
+  .locationBlock h3 {
+    font-size: 16px;
+  }
+
+  .locationBlock p {
+    font-size: 12px;
+  }
+
+  .phoneBlock h4 {
+    font-size: 14px;
+  }
+
+  .phoneBlock p {
+    font-size: 12px;
+  }
 }

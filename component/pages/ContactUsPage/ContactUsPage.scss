@@ -1,4 +1,7 @@
 .contactWrapper {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
   padding: 20px 0;  
   display: flex;
   justify-content: center;
@@ -264,3 +267,163 @@ textarea {
     font-weight: 600;
   }
 }
+
+@media (max-width: 1024px) {
+
+  .contactBox {
+    width: 90%;
+    height: auto;
+    padding: 30px;
+    border-radius: 40px;
+  }
+
+  .content {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .left {
+    width: 100%;
+    margin-top: 0;
+    left: 0;
+
+    h1 {
+      font-size: 42px;
+      line-height: 1.3;
+    }
+
+    p {
+      max-width: 100%;
+    }
+  }
+
+  .right {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+
+  textarea {
+    margin-bottom: 40px;
+  }
+
+  .bottomRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .sendBtn {
+    align-self: flex-start;
+  }
+
+  .infoContainer {
+    flex-direction: column;
+    gap: 40px;
+    width: 90%;
+  }
+
+  .infoLeft,
+  .infoRight {
+    width: 100%;
+  }
+
+  .infoLeft h2 {
+    font-size: 30px;
+  }
+
+  .infoText {
+    font-size: 15px;
+  }
+
+  .infoBlock p {
+    font-size: 15px;
+  }
+
+  .officeContainer {
+    flex-direction: column;
+    gap: 40px;
+    width: 90%;
+  }
+
+  .officeLeft,
+  .officeRight {
+    width: 100%;
+  }
+
+  .officeRight {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .contactWrapper {
+    padding: 10px 0;
+  }
+
+  .contactBox {
+    padding: 20px;
+    border-radius: 30px;
+  }
+
+  .left h1 {
+    font-size: 34px;
+  }
+
+  .left p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .row input,
+  textarea {
+    font-size: 15px;
+  }
+
+  .checkbox {
+    margin-bottom: 30px;
+  }
+
+  .policy {
+    font-size: 12px;
+  }
+
+  .sendBtn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  .infoLeft h2 {
+    font-size: 26px;
+  }
+
+  .infoText {
+    font-size: 14px;
+  }
+
+  .infoBlock h4 {
+    font-size: 15px;
+  }
+
+  .infoBlock p {
+    font-size: 14px;
+  }
+
+  .officeLeft h2 {
+    font-size: 26px;
+  }
+
+  .officeLeft p,
+  .officeRight {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+

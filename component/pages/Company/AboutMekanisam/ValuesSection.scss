@@ -5,14 +5,17 @@
 }
 
 .valuesContainer {
-  width: 1460px; 
   padding: 0 80px;  
+  width: 100%;
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 
 .valuesLeft {
   max-width: 600px;
   margin-bottom: 60px;
-  margin-left: 80px;
+  margin-left: 0px;
 }
 
 .valuesLeft p {
@@ -25,7 +28,7 @@
 .valuesRight {
   max-width: 500px;
   margin-left: auto;   
-  margin-right: 80px;
+  margin-right: 0px;
 }
 
 .valuesRight h2 {
@@ -50,4 +53,34 @@
   line-height: 1.5;
   color: #000;
   max-width: 420px;
+}
+
+@media (max-width: 768px) {
+  .valuesContainer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .valuesRight {
+    margin: 0;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .valuesLeft p {
+    font-size: 15px;
+  }
+
+  .valuesRight h2 {
+    font-size: 17px;
+  }
+
+  .valueItem h3 {
+    font-size: 17px;
+  }
+
+  .valueItem p {
+    font-size: 11px;
+  }
 }

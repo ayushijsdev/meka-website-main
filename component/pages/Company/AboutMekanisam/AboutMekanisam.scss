@@ -1,11 +1,19 @@
+body {
+  overflow-x: hidden;
+}
+
 .AboutWrapper {
   padding: 20px 0;
   display: flex;
   justify-content: center;
+  overflow: hidden;
 }
 
 .AboutBox {
   width: 1460px;
+  width: 100%;
+  max-width: 1460px;
+  margin: 0 auto;
   height: 700px;
   border-radius: 60px;
   padding: 20px 80px 80px;
@@ -33,7 +41,7 @@
 }
 
 .topBar {
-  width: 100%;
+  width: 95%;
   margin-top: -36px;
   margin-bottom: 10px;
 }
@@ -76,3 +84,62 @@
   line-height: 1.4;
   max-width: 180px;
 }
+
+@media (max-width: 768px) {
+
+  .AboutWrapper {
+    padding-top: 0 !important;
+  }
+
+  .AboutBox {
+    padding-left: 15px;
+    padding-right: 15px;
+    height: auto;            
+    padding: 30px 20px;
+    border-radius: 0; 
+    margin-top: -15px;       
+  }
+
+  .topBar {
+    margin-top: 0;           
+    padding-top: 0;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+  }
+
+  .aboutContent {
+    transform: none;         
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .aboutContent h1 {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin: 0 auto 40px;
+  }
+
+  .statsContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .statItem {
+    width: 45%;
+    text-align: center;
+  }
+
+  .statItem h2 {
+    font-size: 28px;
+  }
+
+  .statItem p {
+    font-size: 13px;
+  }
+}
+

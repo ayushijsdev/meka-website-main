@@ -1,0 +1,56 @@
+@import '/styles/config';
+.connectwithteamsec-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  // padding: 0px 15px;
+  @include on(tablet) {
+    padding: 0px 24px;
+    margin: 0px;
+  }
+  @include on(mobile) {
+    padding: 0px 16px;
+  }
+  .connectteam-header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    @include on(tablet) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    h1 {
+      width: 24%;
+      @include on(tablet) {
+        width: auto;
+      }
+    }
+    p {
+      width: 33%;
+      @include on(tablet) {
+        width: 78%;
+      }
+    }
+  }
+  .connectteam-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 75px;
+    @include on(tablet) {
+      flex-direction: column;
+      margin-top: 40px;
+      gap: 30px;
+    }
+    .connectteam-detail-wrapper {
+      width: 27.28%;
+      @include on(tablet) {
+        width: auto;
+      }
+      .mailid-container {
+        margin-bottom: 13px;
+        h4 {
+          color: var(--color-purple-primary);
+        }
+      }
+    }
+  }
+}

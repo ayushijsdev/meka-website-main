@@ -1,5 +1,5 @@
 @import '/styles/config';
-
+ 
 .portfolio {
   &-header {
     background: (
@@ -13,34 +13,48 @@
       )
     );
   }
-
+ 
   &-container {
     display: flex;
     flex-direction: column;
-    gap: 140px;
+    gap: 120px;
     padding: 0px 15px;
-
+ 
     @include on('xtablet') {
       gap: 80px;
     }
-
+ 
     @include on('mobile') {
       gap: 40px;
     }
   }
+ 
+  &-empty-state {
+    max-width: 1266px;
+    margin: -60px auto 0;
+    color: var(--text-color);
+    font-size: 18px;
+    line-height: 1.5;
+    opacity: 0.72;
+ 
+    @include on('mobile') {
+      margin-top: -20px;
+      font-size: 14px;
+    }
+  }
 }
-
+ 
 .btn-bg {
   &--1,
   &--2 {
     background-repeat: no-repeat;
     background-size: cover;
   }
-
+ 
   &--1 {
     background-image: url('../../../public/images/big_btn_1.svg');
   }
-
+ 
   &--2 {
     background-image: url('../../../public/images/big_btn_2.svg');
     @include on('mobile') {
@@ -48,3 +62,4 @@
     }
   }
 }
+ 

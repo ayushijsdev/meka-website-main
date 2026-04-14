@@ -1,0 +1,31 @@
+@import '/styles/config';
+.socialmedia-wrapper {
+  margin: auto;
+  display: flex;
+  gap: 70px;
+  justify-content: center;
+  margin-top: 13rem;
+  flex-wrap: wrap;
+  @include on(xtablet) {
+    gap: 50px;
+  }
+  @include on(mobile) {
+    gap: 20px;
+    // margin-top: 110px;
+  }
+  @include on(xmobile) {
+    gap: 2px;
+    margin-top: 11rem;
+    img {
+      width: 40px;
+    }
+  }
+  img {
+    width: 50px;
+    height: 50px;
+    @include on(mobile) {
+      width: 40px;
+      height: 40px;
+    }
+  }
+}

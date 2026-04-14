@@ -1,0 +1,42 @@
+@import '/styles/config';
+.ourofc-container {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 140px;
+  // padding: 0px 15px;
+  @include on(tablet) {
+    margin: 0px;
+    padding: 0px 24px;
+    flex-direction: column;
+    margin-bottom: 80px;
+  }
+
+  @include on(mobile) {
+    margin-bottom: 40px;
+    padding: 0px 16px;
+  }
+  .ourofc-info-container {
+    width: 53.54%;
+    @include on(tablet) {
+      width: 91%;
+    }
+    @include on(mobile) {
+      width: auto;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+  }
+  .ourofc-address {
+    width: 21.74%;
+    @include on(tablet) {
+      width: auto;
+      margin-top: 40px;
+    }
+    .phone {
+      margin-top: 13px;
+    }
+  }
+}

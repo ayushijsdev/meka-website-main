@@ -1,0 +1,50 @@
+@import '/styles/config';
+.cometovisit-us-wrapper {
+  max-width: 1266px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: -140px;
+  @media screen and (max-width: 1280px) {
+    padding: 0px 24px;
+  }
+  @include on(tablet) {
+    flex-direction: column;
+    gap: 40px;
+  }
+  @include on(mobile) {
+    padding: 0px 16px;
+  }
+
+  .visitus-leftside {
+    // width: 49.52%;
+    max-width: 627px;
+    @include on(xtablet) {
+      width: 75%;
+    }
+    @include on(mobile) {
+      width: auto;
+    }
+
+    h2 {
+      margin-bottom: 29px;
+      @include on(mobile) {
+        margin-bottom: 10px;
+      }
+    }
+  }
+  .visitus-rightside {
+    // width: 20.65%;
+    max-width: 264px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: baseline;
+    @include on(xtablet) {
+      width: 40%;
+    }
+    @include on(mobile) {
+      width: auto;
+    }
+  }
+}

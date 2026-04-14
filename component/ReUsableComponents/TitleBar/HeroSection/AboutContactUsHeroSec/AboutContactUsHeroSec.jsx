@@ -57,7 +57,7 @@ function AboutContactUsHeroSec() {
         );
         event.target.value = '';
         return;
-      }
+      }   
 
       if (file.size > maxSize) {
         alert('File size should not exceed 50MB.');

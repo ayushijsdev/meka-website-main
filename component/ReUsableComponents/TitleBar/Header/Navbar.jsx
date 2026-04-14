@@ -94,11 +94,11 @@ const Navbar = ({ maxWidth }) => {
                   }}
                 ></div>
               </div>
-              {/* <Link href='/portfolio'>
+               <Link href='/portfolio'>
                 <div className='tringle-container'>
                   <p className='content_para'>Case studies</p>
                 </div>
-              </Link> */}
+              </Link> 
               {/* <div className='tringle-container'>
                 <p
                   className='content_para'
